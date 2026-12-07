@@ -11,7 +11,7 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v18.2.3/rime-wanxiang-shyplus-fuzhu.zip",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.3/rime-wanxiang-shyplus-fuzhu.zip",
     "hash": "7b744b77464f22dcaa2518a3a57579f2fc69fcb2a77660b5f01482bddb6de018",
     "conflicts": [
         "amzxyz.rime_wanxiang",
@@ -69,6 +69,6 @@
         }
     },
     "autoupdate": {
-        "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v$version/rime-wanxiang-shyplus-fuzhu.zip"
+        "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v$version/rime-wanxiang-shyplus-fuzhu.zip"
     }
 }

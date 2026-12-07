@@ -11,7 +11,7 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v18.2.3/rime-wanxiang-pure.zip",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.3/rime-wanxiang-pure.zip",
     "hash": "94bb04bac4c1a8fd7709e0023b6b6617f46ad12cf351b645fb2a9866c8a2fbce",
     "conflicts": [
         "amzxyz.rime_wanxiang",
@@ -69,6 +69,6 @@
         }
     },
     "autoupdate": {
-        "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v$version/rime-wanxiang-pure.zip"
+        "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v$version/rime-wanxiang-pure.zip"
     }
 }

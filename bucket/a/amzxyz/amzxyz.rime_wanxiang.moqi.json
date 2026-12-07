@@ -11,7 +11,7 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v18.2.3/rime-wanxiang-moqi-fuzhu.zip",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.3/rime-wanxiang-moqi-fuzhu.zip",
     "hash": "efa6686a4473588468a3bd84dcbc63e04b9612ca891b66aa14a6f9813bb1842c",
     "conflicts": [
         "amzxyz.rime_wanxiang",
@@ -69,6 +69,6 @@
         }
     },
     "autoupdate": {
-        "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v$version/rime-wanxiang-moqi-fuzhu.zip"
+        "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v$version/rime-wanxiang-moqi-fuzhu.zip"
     }
 }
