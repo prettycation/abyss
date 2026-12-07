@@ -3,20 +3,20 @@
 <p align="center">
     <span>English</span> |
     <a href="README.zh-CN.md">简体中文</a> |
-    <a href="https://github.com/prettycation/abyss">GitHub</a> |
+    <a href="https://github.com/abgox/abyss">GitHub</a> |
     <a href="https://atomgit.com/abgox/abyss">AtomGit</a> |
     <a href="https://gitee.com/abgox/abyss">Gitee</a>
 </p>
 
 <p align="center">
-    <a href="https://github.com/prettycation/abyss">
-        <img src="https://img.shields.io/github/stars/prettycation/abyss" alt="github stars" />
+    <a href="https://github.com/abgox/abyss">
+        <img src="https://img.shields.io/github/stars/abgox/abyss" alt="github stars" />
     </a>
-    <a href="https://github.com/prettycation/abyss/blob/main/LICENSE">
-        <img src="https://img.shields.io/github/license/prettycation/abyss" alt="license" />
+    <a href="https://github.com/abgox/abyss/blob/main/LICENSE">
+        <img src="https://img.shields.io/github/license/abgox/abyss" alt="license" />
     </a>
-    <a href="https://github.com/prettycation/abyss">
-        <img src="https://img.shields.io/github/created-at/prettycation/abyss" alt="created" />
+    <a href="https://github.com/abgox/abyss">
+        <img src="https://img.shields.io/github/created-at/abgox/abyss" alt="created" />
     </a>
 </p>
 
@@ -25,10 +25,10 @@
         <img src="https://img.shields.io/badge/platform-Windows%2010+-blue" alt="platform" />
     </a>
     <a href="https://abyss.abgox.com/manifests">
-        <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprettycation%2Fabyss%2Frefs%2Fheads%2Findex%2Fmanifests.json&query=%24.count&label=manifests" alt="manifests" />
+        <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabgox%2Fabyss%2Frefs%2Fheads%2Findex%2Fmanifests.json&query=%24.count&label=manifests" alt="manifests" />
     </a>
-    <a href="https://github.com/prettycation/abyss/commits">
-        <img src="https://img.shields.io/github/commit-activity/m/prettycation/abyss" alt="commit activity" />
+    <a href="https://github.com/abgox/abyss/commits">
+        <img src="https://img.shields.io/github/commit-activity/m/abgox/abyss" alt="commit activity" />
     </a>
 </p>
 
@@ -48,24 +48,6 @@
 >
 > - [abyss is an engineered and opinionated Scoop bucket.](https://abyss.abgox.com/docs/why-abyss)
 > - Its [manifests](https://abyss.abgox.com/manifests) are written with [util](./util/) and [a unique bucket name](https://abyss.abgox.com/docs/bucket-name), making them unusable for other buckets.
-
-## Switch an existing Abyss installation to this fork
-
-This is a continuation of the original Abyss bucket by abgox, with the original package identifiers, hooks and persistence namespace kept intact. The old installation must have been registered locally as `abyss`.
-
-```powershell
-# Replace <Scoop root> with your actual Scoop installation root.
-$bucketPath = '<Scoop root>\buckets\abyss'
-git -C $bucketPath remote set-url origin https://github.com/prettycation/abyss.git
-git -C $bucketPath pull --ff-only origin main
-scoop update
-scoop status
-# Update installed applications when the displayed versions are appropriate:
-scoop update -a
-```
-
-Keep the bucket name **abyss** (not prettycation/abyss). Do not uninstall or purge installed packages; keep your existing Scoop core, configuration, and `persist/@abgox.abyss` directory. The fork restores bucket maintenance; it cannot revive a vanished upstream application release or guarantee every individual package update. The preferred method changes only the remote URL and fast-forwards the existing main branch. If the histories have diverged, do not reset or force-pull: back up any local edits, then fall back to `scoop bucket rm abyss` and `scoop bucket add abyss https://github.com/prettycation/abyss`.
-
 
 ## Features
 
@@ -105,7 +87,7 @@ Keep the bucket name **abyss** (not prettycation/abyss). Do not uninstall or pur
 1. Add the [abyss](https://abyss.abgox.com) bucket.
 
    ```shell
-   scoop bucket add abyss https://github.com/prettycation/abyss
+   scoop bucket add abyss https://github.com/abgox/abyss
    ```
 
    ```shell
