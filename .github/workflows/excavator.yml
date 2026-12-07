@@ -1,124 +1,77 @@
 name: Excavator
 on:
   workflow_dispatch:
+    inputs:
+      app:
+        description: 'Manifest identifier or glob (* = all)'
+        required: false
+        default: '*'
+        type: string
   repository_dispatch:
     types: [cron-trigger]
-#   schedule:
-#     - cron: "23 */1 * * *"
+  schedule:
+    - cron: '23 */4 * * *'
 
 permissions:
   contents: write
 
 concurrency:
-  group: excavator
+  group: abyss-maintenance
   cancel-in-progress: false
 
 jobs:
   excavate:
     name: Excavate
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: windows-latest
-    continue-on-error: true
-    strategy:
-      fail-fast: false
-      matrix:
-        segment: ${{ fromJSON(vars.SEGMENT) }}
+    timeout-minutes: 210
     env:
       TOKEN_POOL: ${{ secrets.TOKEN_POOL }}
-      SEGMENT: ${{ matrix.segment }}
+      SCOOP_GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      APP: ${{ inputs.app || '*' }}
+      PS_MODULE_LIST: ${{ vars.PS_MODULE_LIST }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           ref: ${{ github.event.repository.default_branch }}
-
-      - name: Cache Module
-        id: cache-module
-        uses: actions/cache@v5
+          fetch-depth: 50
+      - name: Prepare recovered Scoop core
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
-          path: ~/Documents/PowerShell/Modules
-          key: PowerShell-Modules
-
-      - name: Install Module
-        if: steps.cache-module.outputs.cache-hit != 'true'
-        env:
-          PS_MODULE_LIST: ${{ vars.PS_MODULE_LIST }}
-        shell: pwsh
-        run: $env:PS_MODULE_LIST -split ',' | ForEach-Object { Install-Module $_ -Repository PSGallery -Force }
-
-      - name: Excavate
-        # uses: ScoopInstaller/GitHubActions@main
-        uses: abgox/ScoopInstaller-GitHubActions@abyss
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SCOOP_REPO: https://github.com/abgox/ScoopInstaller-Scoop
-          SCOOP_BRANCH: abyss
-          SKIP_UPDATED: 1
-          THROW_ERROR: 0
-          SEGMENT: ${{ matrix.segment }}
-
-  check-rate-limit:
-    name: Check Rate Limit
-    needs: excavate
-    runs-on: ubuntu-latest
-    env:
-      TOKEN_POOL: ${{ secrets.TOKEN_POOL }}
-    steps:
-      - name: Check Rate Limit
+          repository: prettycation/ScoopInstaller-Scoop
+          ref: dc51516e134c4308b8e6d9b26f787e3f3b19dc6c
+          path: .ci/scoop
+          persist-credentials: false
+      - name: Install checkver modules
         shell: pwsh
         run: |
-          # Check Rate Limit
-          $headers = @{}
-          $tokens = $env:TOKEN_POOL.Split(',') | ForEach-Object { $_.Trim() } | Where-Object { $_ }
-          for ($i = 0; $i -lt $tokens.Count; $i++) {
-              $t = $tokens[$i]
-              $headers["Authorization"] = "Bearer $t"
-              try {
-                  $response = Invoke-RestMethod -Uri "https://api.github.com/rate_limit" -Headers $headers
-                  Write-Output $response.rate
-              }
-              catch {
-                  Write-Output "Token $($i + 1) : Failed to check rate limit"
-              }
+          $ErrorActionPreference = 'Stop'
+          $modules = @('powershell-yaml') + @($env:PS_MODULE_LIST -split ',' | ForEach-Object { $_.Trim() } | Where-Object { $_ })
+          foreach ($module in ($modules | Select-Object -Unique)) {
+            if (!(Get-Module -ListAvailable -Name $module)) {
+              Install-Module $module -Repository PSGallery -Scope CurrentUser -Force
+            }
           }
-
-  check-hash:
-    name: Check Hash Difference
-    needs: excavate
-    runs-on: ubuntu-latest
-    outputs:
-      should_sync: ${{ steps.compare.outputs.should_sync }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 1
-
-      - name: Compare Hash
-        id: compare
+      - name: Run native Abyss checkver and publish manifest updates
+        shell: pwsh
         run: |
-          INITIAL_HASH="${{ github.sha }}"
-          CURRENT_HASH=$(git rev-parse HEAD)
-          echo "Initial: $INITIAL_HASH"
-          echo "Current: $CURRENT_HASH"
-          if [ "$CURRENT_HASH" = "$INITIAL_HASH" ]; then
-            echo "should_sync=false" >> $GITHUB_OUTPUT
-          else
-            echo "should_sync=true" >> $GITHUB_OUTPUT
-          fi
-
-  git-mirror:
-    name: Git Mirror
-    needs: check-hash
-    runs-on: ubuntu-latest
-    steps:
-      - uses: abgox/git-mirror-action@main
-        with:
-          src_url: git@github.com:${{ github.repository }}.git
-          dst_url: |
-            - git@atomgit.com:${{ github.repository }}.git
-            - git@gitee.com:${{ github.repository }}.git
-          src_ssh_key: ${{ secrets.SSH_PRIVATE_KEY_GITHUB }}
-          dst_ssh_key: |
-            - ${{ secrets.SSH_PRIVATE_KEY_ATOMGIT }}
-            - ${{ secrets.SSH_PRIVATE_KEY_GITEE }}
+          $env:SCOOP_HOME = (Resolve-Path '.ci/scoop').Path
+          $env:SCOOP = Join-Path $env:RUNNER_TEMP 'abyss-scoop'
+          $env:SCOOP_GLOBAL = Join-Path $env:RUNNER_TEMP 'abyss-global'
+          $env:SCOOP_CACHE = Join-Path $env:SCOOP 'cache'
+          $env:XDG_CONFIG_HOME = Join-Path $env:RUNNER_TEMP 'abyss-config'
+          foreach ($dir in @($env:SCOOP, $env:SCOOP_GLOBAL, $env:SCOOP_CACHE, "$env:XDG_CONFIG_HOME\scoop", "$env:SCOOP\apps\scoop", "$env:SCOOP\shims", "$env:SCOOP\buckets")) {
+            New-Item -ItemType Directory -Path $dir -Force | Out-Null
+          }
+          New-Item -ItemType Junction -Path "$env:SCOOP\apps\scoop\current" -Target $env:SCOOP_HOME | Out-Null
+          @{ root_path = $env:SCOOP; global_path = $env:SCOOP_GLOBAL; last_update = (Get-Date).ToString('o'); aria2_enabled = $false } |
+            ConvertTo-Json | Set-Content "$env:XDG_CONFIG_HOME\scoop\config.json" -Encoding utf8
+          $env:Path = "$env:SCOOP\shims;$env:Path"
+          # Invoke the bucket's extended checkver, not the stock core's checkver.
+          # Individual unavailable upstream releases must not block unrelated apps.
+          pwsh -NoProfile -File ./bin/checkver.ps1 -App $env:APP -Update -SkipUpdated -MaxConcurrency 24
+          if ($LASTEXITCODE -ne 0) { throw 'Native checkver failed.' }
+          ./script/sort-json.ps1
+          ./script/push-change.ps1 -branch $env:DEFAULT_BRANCH -path bucket -message 'chore: update application manifests'

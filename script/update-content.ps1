@@ -1,5 +1,5 @@
 #!/usr/bin/env pwsh
-#Requires -Version 7.6.5
+#Requires -Version 7.0
 
 param(
     # Directory holding the generated index files.

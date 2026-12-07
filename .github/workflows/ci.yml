@@ -1,76 +1,91 @@
 name: CI
 
 on:
-  workflow_dispatch:
+  pull_request:
   push:
-    branches:
-      - main
+    branches: [main, 'fix/restore-bucket-updates']
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Excavator]
+    types: [completed]
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  update-content:
-    name: Update Content
-    runs-on: ubuntu-latest
+  bucket-switch:
+    name: Bucket switch and persistence (${{ matrix.shell }})
+    if: github.event_name != 'workflow_run'
+    runs-on: windows-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        shell: [powershell, pwsh]
+    defaults:
+      run:
+        shell: ${{ matrix.shell }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+          path: abyss
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: ScoopInstaller/Scoop
+          ref: e6aa3b366bdee8ed138c1e0f7b85192ebdd35d0f
+          path: scoop_core
+          persist-credentials: false
+      - name: Test remote URL switch, removal fallback and update
+        run: .\abyss\script\test-bucket-switch.ps1 -ScoopSource (Convert-Path '.\scoop_core')
+
+  maintain:
+    name: Sort and publish index
+    if: >-
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'workflow_run' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == github.event.repository.default_branch &&
+      github.event.workflow_run.head_repository.full_name == github.repository)) &&
+      github.ref_name == github.event.repository.default_branch
     permissions:
       contents: write
-    steps:
-      - name: Checkout main
-        uses: actions/checkout@v6
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-          fetch-depth: 50
-          path: main
-
-      - name: Checkout index
-        uses: actions/checkout@v6
-        with:
-          ref: index
-          fetch-depth: 50
-          path: index
-
-      - name: Update index
-        shell: pwsh
-        working-directory: ./main
-        run: ./script/update-content.ps1 -IndexDir ../index
-
-      - name: Push index
-        shell: pwsh
-        working-directory: ./index
-        run: |
-          ../main/script/push-change.ps1 -branch index -message 'chore: automatically update some content [skip ci]'
-
-  sort-json:
-    name: Sort JSON and Push
+    concurrency:
+      group: abyss-maintenance
+      cancel-in-progress: false
     runs-on: windows-latest
+    env:
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 50
-
-      - name: Sort JSON and Push
+      - name: Sort manifests
         shell: pwsh
         run: |
-          $manual = "${{ github.event_name }}" -eq "workflow_dispatch"
-          ./script/sort-json.ps1 -All:$manual
-          ./script/push-change.ps1 -message "(chore): automatically sort json [skip ci]"
-
-  git-mirror:
-    name: Git Mirror
-    needs: sort-json
-    runs-on: ubuntu-latest
-    steps:
-      - uses: abgox/git-mirror-action@main
-        with:
-          src_url: git@github.com:${{ github.repository }}.git
-          dst_url: |
-            - git@atomgit.com:${{ github.repository }}.git
-            - git@gitee.com:${{ github.repository }}.git
-          src_ssh_key: ${{ secrets.SSH_PRIVATE_KEY_GITHUB }}
-          dst_ssh_key: |
-            - ${{ secrets.SSH_PRIVATE_KEY_ATOMGIT }}
-            - ${{ secrets.SSH_PRIVATE_KEY_GITEE }}
-          branches: "main,index"
+          ./script/sort-json.ps1 -All
+          ./script/push-change.ps1 -branch $env:DEFAULT_BRANCH -path bucket -message 'chore: sort manifests [skip ci]'
+      - name: Generate manifest index
+        shell: pwsh
+        run: ./script/update-content.ps1 -IndexDir $env:RUNNER_TEMP
+      - name: Publish manifest index (bootstrap if absent)
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin refs/heads/index >/dev/null; then
+            git fetch origin refs/heads/index
+            git switch --detach FETCH_HEAD
+          else
+            rc=$?
+            if [ "$rc" -ne 2 ]; then exit "$rc"; fi
+            git switch --orphan index
+          fi
+          cp "$RUNNER_TEMP/manifests.json" manifests.json
+          git add -f -- manifests.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: update manifest index'
+            git push origin HEAD:refs/heads/index
+          fi

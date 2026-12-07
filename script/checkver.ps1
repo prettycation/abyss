@@ -282,11 +282,7 @@ function A-Invoke-GitHubAPI {
     }
     $tokenPool = @()
     if ($env:GITHUB_ACTIONS) {
-        $env:TOKEN_POOL -split ',' | ForEach-Object { if ($_) { $tokenPool += $_ } }
-        if (!$tokenPool) {
-            Write-Error '$env:TOKEN_POOL is invalid'
-            return
-        }
+        $env:TOKEN_POOL -split ',' | ForEach-Object { if ($_.Trim()) { $tokenPool += $_.Trim() } }
     }
     else {
         try {
@@ -297,6 +293,7 @@ function A-Invoke-GitHubAPI {
     }
 
     $env:SCOOP_GH_TOKEN, $env:GITHUB_TOKEN, $env:GH_TOKEN | Where-Object { $_ } | ForEach-Object { $tokenPool += $_ }
+    $tokenPool = @($tokenPool | Select-Object -Unique)
 
     $client = A-Get-GitHubHttpClient
 
@@ -332,7 +329,7 @@ function A-Invoke-GitHubAPI {
                 $retryAfter = @($retryAfter)[0]
                 $response.Dispose()
                 if ($null -ne $remaining -and $remaining -eq '0') {
-                    if ($env:GITHUB_ACTIONS) {
+                    if ($env:GITHUB_ACTIONS -and $tokenPool.Count -gt 1) {
                         Write-Warning "Token [$currentIndex] exhausted. Switching..."
                         $currentIndex = ($currentIndex + 1) % $tokenPool.Count
                         [Environment]::SetEnvironmentVariable('TOKEN_POOL_ORDER', $currentIndex, 'User')
