@@ -11,7 +11,7 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v18.2.3/rime-wanxiang-flypy-fuzhu.zip",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.3/rime-wanxiang-flypy-fuzhu.zip",
     "hash": "283d9fbe496a76344daba1226a81f195819a29bf1f9cd20c9b3d304bb83ceb0d",
     "conflicts": [
         "amzxyz.rime_wanxiang",
@@ -69,6 +69,6 @@
         }
     },
     "autoupdate": {
-        "url": "https://github.com/amzxyz/rime_wanxiang/releases/download/v$version/rime-wanxiang-flypy-fuzhu.zip"
+        "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v$version/rime-wanxiang-flypy-fuzhu.zip"
     }
 }

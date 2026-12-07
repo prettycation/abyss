@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/tool/wanxiang-tools.exe",
-            "hash": "769c2c69447589f096e9032645f3ecbc5de79e0c2e324dd2bac608dd0dc99300"
+            "url": "https://github.com/amzxyz/rime-wanxiang-data/releases/download/tool/wanxiang-tools.exe",
+            "hash": "a5f4c18c6e55b97ba93d65b8733c3c5cc17adb8aa8aa82007f106950585ef214"
         }
     },
     "extract_to": "app",
@@ -40,13 +40,13 @@
         "A-Complete-Uninstall"
     ],
     "checkver": {
-        "url": "https://github.com/amzxyz/RIME-LMDG/releases/tag/tool",
+        "url": "https://github.com/amzxyz/rime-wanxiang-data/releases/tag/tool",
         "regex": "v([\\d.]{3,})"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/tool/wanxiang-tools.exe"
+                "url": "https://github.com/amzxyz/rime-wanxiang-data/releases/download/tool/wanxiang-tools.exe"
             }
         }
     }
