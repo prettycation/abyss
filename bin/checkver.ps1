@@ -526,7 +526,7 @@ function Start-NextDownload {
         }
 
         $url = substitute $json.checkver.url $substitutions
-        if ($url -like '*api.github.com/*') {
+        if ($script:GitHubToken -and $url -like '*api.github.com/*') {
             $wc.Headers.Add('Authorization', "Bearer $script:GitHubToken")
         }
 

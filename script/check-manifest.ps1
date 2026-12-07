@@ -187,7 +187,7 @@ foreach ($file in $files) {
 
     # Extra
     $line += if (Test-Path "$extra_dir\$m") {
-        "[Yes](https://github.com/abgox/abyss/tree/main/extra/$m)"
+        "[Yes](https://github.com/prettycation/abyss/tree/main/extra/$m)"
     }
     elseif ($pr_extra_files -like "extra/$m/*") {
         'Yes'
@@ -219,8 +219,8 @@ $guide = @'
 - **Location**: The external installation location of the app.
 - **Admin**: Whether the app requires admin permission to install or uninstall.
 - **Persistence**: The persistence method used for app data.
-- **Extra**: Whether extra files or directories exist for persistence in the [extra](https://github.com/abgox/abyss/tree/main/extra) directory.
-- **Schema**: Whether the manifest complies with the [JSON Schema](https://github.com/abgox/abyss/blob/main/schema/scoop-manifest.en-US.json).
+- **Extra**: Whether extra files or directories exist for persistence in the [extra](https://github.com/prettycation/abyss/tree/main/extra) directory.
+- **Schema**: Whether the manifest complies with the [JSON Schema](https://github.com/prettycation/abyss/blob/main/schema/scoop-manifest.en-US.json).
 
 </details>
 

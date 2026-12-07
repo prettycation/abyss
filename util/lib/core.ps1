@@ -195,5 +195,5 @@ function A-Show-Notes {
 function A-Show-IssueCreationPrompt {
     # Write-Host "Please contact the bucket maintainer!" -ForegroundColor DarkRed -NoNewline
     Write-Host 'Something went wrong here.' -ForegroundColor DarkRed -NoNewline
-    Write-Host "`nPlease try again or create a new issue by using the following link and paste your console output:`nhttps://github.com/abgox/abyss/issues/new?template=bug-report.yml" -ForegroundColor DarkRed
+    Write-Host "`nPlease try again or create a new issue by using the following link and paste your console output:`nhttps://github.com/prettycation/abyss/issues/new?template=bug-report.yml" -ForegroundColor DarkRed
 }
