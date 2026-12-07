@@ -3,7 +3,7 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, 'fix/restore-bucket-updates']
   workflow_dispatch:
   workflow_run:
     workflows: [Excavator]
@@ -36,7 +36,7 @@ jobs:
           ref: e6aa3b366bdee8ed138c1e0f7b85192ebdd35d0f
           path: scoop_core
           persist-credentials: false
-      - name: Test bucket removal, replacement and update
+      - name: Test remote URL switch, removal fallback and update
         run: .\abyss\script\test-bucket-switch.ps1 -ScoopSource (Convert-Path '.\scoop_core')
 
   maintain:

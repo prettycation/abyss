@@ -33,7 +33,9 @@ function Invoke-ScoopFixture {
 function New-FixtureBucket([string]$Path, [string]$Version) {
     $manifestDir = Join-Path $Path 'bucket\t\Test'
     [void][IO.Directory]::CreateDirectory($manifestDir)
-    Copy-Item -LiteralPath "$PSScriptRoot\..\util" -Destination $Path -Recurse
+    if (!(Test-Path -LiteralPath "$Path\util")) {
+        Copy-Item -LiteralPath "$PSScriptRoot\..\util" -Destination $Path -Recurse
+    }
     $payload = Join-Path $root "payload-$Version"
     [void][IO.Directory]::CreateDirectory("$payload\data")
     [IO.File]::WriteAllText("$payload\data\sentinel.txt", "default-$Version")
@@ -57,7 +59,9 @@ function New-FixtureBucket([string]$Path, [string]$Version) {
         post_uninstall = $load + @('A-Complete-Uninstall')
     }
     [IO.File]::WriteAllText("$manifestDir\Test.Portable.json", ($m | ConvertTo-Json -Depth 20), [Text.UTF8Encoding]::new($false))
-    Invoke-GitChecked -C $Path init --quiet --initial-branch=main
+    if (!(Test-Path -LiteralPath "$Path\.git")) {
+        Invoke-GitChecked -C $Path init --quiet --initial-branch=main
+    }
     Invoke-GitChecked -C $Path add .
     Invoke-GitChecked -C $Path -c 'user.name=Fixture' -c 'user.email=fixture@example.invalid' commit --quiet -m "Fixture $Version"
 }
@@ -82,6 +86,7 @@ try {
     $old = Join-Path $root 'old'
     $new = Join-Path $root 'new'
     New-FixtureBucket $old '1.0'
+    Invoke-GitChecked clone --quiet $old $new
     New-FixtureBucket $new '2.0'
     # Map two URL identities to local Git repositories without touching GitHub
     # or the runner's global Git configuration.
@@ -101,6 +106,21 @@ try {
     Assert-True ((Get-Item -LiteralPath $profileData -Force).LinkType -eq 'Junction') 'Shared junction missing'
     $actualShared = @((Get-Item -LiteralPath $profileData -Force).Target)[0]
     Assert-True ($actualShared.StartsWith($shared + '\', [StringComparison]::OrdinalIgnoreCase)) 'Shared persistence namespace changed'
+    # Preferred migration: retain the existing Git checkout and update only origin.
+    $oldCommit = (Invoke-GitChecked -C $bucketRoot rev-parse HEAD).Trim()
+    Invoke-GitChecked -C $bucketRoot remote set-url origin $env:GIT_CONFIG_VALUE_1
+    Assert-True ((Invoke-GitChecked -C $bucketRoot config --get remote.origin.url).Trim() -eq $env:GIT_CONFIG_VALUE_1) 'Origin URL was not updated'
+    Invoke-GitChecked -C $bucketRoot pull --ff-only origin main
+    Invoke-GitChecked -C $bucketRoot merge-base --is-ancestor $oldCommit HEAD
+    Assert-True (Test-Path -LiteralPath "$bucketRoot\bucket\t\Test\Test.Portable.json") 'Nested manifest not found after remote switch'
+    Invoke-ScoopFixture update Test.Portable
+    Assert-True (Test-Path -LiteralPath "$env:SCOOP\apps\Test.Portable\2.0") 'Remote-only migration did not update the app'
+    Assert-Content "$current\app\data\sentinel.txt" 'private-user-data'
+    Assert-Content "$current\app\config.ini" 'private-user-config'
+    Assert-Content "$profileData\sentinel.txt" 'external-user-data'
+    Assert-True (@((Get-Item -LiteralPath $profileData -Force).Target)[0] -eq $actualShared) 'Remote-only migration changed the shared target'
+    # Also cover the existing remove/re-add fallback against a later release.
+    New-FixtureBucket $new '3.0'
     Invoke-ScoopFixture bucket rm abyss
     Assert-True (!(Test-Path -LiteralPath $bucketRoot)) 'Old bucket still exists'
     Assert-Content "$private\data\sentinel.txt" 'private-user-data'
@@ -108,14 +128,14 @@ try {
     Invoke-ScoopFixture bucket add abyss $env:GIT_CONFIG_VALUE_1
     Assert-True (Test-Path -LiteralPath "$bucketRoot\bucket\t\Test\Test.Portable.json") 'Nested manifest not restored'
     Invoke-ScoopFixture update Test.Portable
-    Assert-True (Test-Path -LiteralPath "$env:SCOOP\apps\Test.Portable\2.0") 'Application version did not change'
+    Assert-True (Test-Path -LiteralPath "$env:SCOOP\apps\Test.Portable\3.0") 'Fallback migration did not update the app'
     Assert-Content "$current\app\data\sentinel.txt" 'private-user-data'
     Assert-Content "$current\app\config.ini" 'private-user-config'
     Assert-Content "$private\data\sentinel.txt" 'private-user-data'
     Assert-Content "$profileData\sentinel.txt" 'external-user-data'
     Assert-Content "$actualShared\sentinel.txt" 'external-user-data'
     Assert-True (@((Get-Item -LiteralPath $profileData -Force).Target)[0] -eq $actualShared) 'Shared junction target changed'
-    Write-Host 'Bucket removal/replacement, native update and persistence passed.'
+    Write-Host 'Remote URL replacement, remove/re-add fallback, native updates and persistence passed.'
 } finally {
     if ($server -and !$server.HasExited) { Stop-Process -Id $server.Id -Force }
     # Disposable runner: preserve fixture state for diagnostics.

@@ -54,15 +54,17 @@
 This is a continuation of the original Abyss bucket by abgox, with the original package identifiers, hooks and persistence namespace kept intact. The old installation must have been registered locally as `abyss`.
 
 ```powershell
-scoop bucket rm abyss
-scoop bucket add abyss https://github.com/prettycation/abyss
+# Replace <Scoop root> with your actual Scoop installation root.
+$bucketPath = '<Scoop root>\buckets\abyss'
+git -C $bucketPath remote set-url origin https://github.com/prettycation/abyss.git
+git -C $bucketPath pull --ff-only origin main
 scoop update
 scoop status
 # Update installed applications when the displayed versions are appropriate:
 scoop update -a
 ```
 
-Keep the bucket name **abyss** (not prettycation/abyss). Do not uninstall or purge installed packages; keep your existing Scoop core, configuration, and `persist/@abgox.abyss` directory. The fork restores bucket maintenance; it cannot revive a vanished upstream application release or guarantee every individual package update. If the old bucket checkout has local edits, save them before removing it.
+Keep the bucket name **abyss** (not prettycation/abyss). Do not uninstall or purge installed packages; keep your existing Scoop core, configuration, and `persist/@abgox.abyss` directory. The fork restores bucket maintenance; it cannot revive a vanished upstream application release or guarantee every individual package update. The preferred method changes only the remote URL and fast-forwards the existing main branch. If the histories have diverged, do not reset or force-pull: back up any local edits, then fall back to `scoop bucket rm abyss` and `scoop bucket add abyss https://github.com/prettycation/abyss`.
 
 
 ## Features

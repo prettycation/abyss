@@ -54,15 +54,17 @@
 本仓库延续原作者 abgox 的 Abyss，保留原有应用标识、生命周期和持久化命名空间。原 bucket 在本地的名称必须是 `abyss`。
 
 ```powershell
-scoop bucket rm abyss
-scoop bucket add abyss https://github.com/prettycation/abyss
+# 将 <Scoop root> 替换为你的实际 Scoop 安装目录。
+$bucketPath = '<Scoop root>\buckets\abyss'
+git -C $bucketPath remote set-url origin https://github.com/prettycation/abyss.git
+git -C $bucketPath pull --ff-only origin main
 scoop update
 scoop status
 # 确认待更新版本无误后：
 scoop update -a
 ```
 
-本地 bucket 名称仍须是 **abyss**，不要卸载或清理原有应用，不要更改现有 Scoop core、配置或 `persist/@abgox.abyss` 目录。此修复恢复 bucket 维护能力，但无法恢复已删除的第三方安装包，也不保证每一个应用都能立即更新。旧 bucket 若有本地修改，请先备份。
+本地 bucket 名称仍须是 **abyss**，不要卸载或清理原有应用，不要更改现有 Scoop core、配置或 `persist/@abgox.abyss` 目录。此修复恢复 bucket 维护能力，但无法恢复已删除的第三方安装包，也不保证每一个应用都能立即更新。推荐直接更换 remote URL 并快进本地 main 分支，不删除 bucket。如果 Git 历史已经分叉，不要强制 reset 或 pull；先备份本地修改，再使用 `scoop bucket rm abyss` 和 `scoop bucket add abyss https://github.com/prettycation/abyss` 作为备选方案。
 
 
 ## 特性
