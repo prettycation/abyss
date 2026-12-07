@@ -1,5 +1,5 @@
 {
-    "version": "0.23.0",
+    "version": "0.24.0",
     "description": "一个简单优雅的 MarkDown 编辑器 | A simple and elegant markdown editor",
     "homepage": "https://www.marktext.cc",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0-setup.exe",
-            "hash": "49bf66035f92072ce7dd8fa2f88b91f7036d674c05f872355a2d6e366fc53964"
+            "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe",
+            "hash": "5570fb9158e05c81ac7903ce5e8a8e9eac11b33ea0e834c9f10ba1fdfe3d8fec"
         },
         "arm64": {
-            "url": "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-arm64-0.23.0-setup.exe",
-            "hash": "215fe896f23498a6c4e1e1e159d825d69582ba31288feaa64067a26e4c787509"
+            "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-arm64-0.24.0-setup.exe",
+            "hash": "5931d99780453fec410b4513e63ad6668652994425a43931bd2714e8e5733c5b"
         }
     },
     "bin": "app\\MarkText.exe",

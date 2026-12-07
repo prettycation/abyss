@@ -1,5 +1,5 @@
 {
-    "version": "0.9.2",
+    "version": "0.11.1",
     "description": "一个非交互式终端模拟器，它能执行单个命令，在内部虚拟会话中渲染其输出，并将屏幕截图导出为 SVG 文件 | A non-interactive terminal emulator that executes a single command, renders its output in an internal virtual session, and exports a screenshot as an SVG file",
     "homepage": "https://github.com/pamburus/termframe",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pamburus/termframe/releases/download/v0.9.2/termframe-windows.zip",
-            "hash": "f4b0a86b829ed5c258dc924258a48e8a275bcd2455794b1910d99ae9531f866b"
+            "url": "https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows.zip",
+            "hash": "111ea4c5ff94d8226159139dde00812c298bf3cda16c8f259e467b33694b721c"
         },
         "arm64": {
-            "url": "https://github.com/pamburus/termframe/releases/download/v0.9.2/termframe-windows-arm64.zip",
-            "hash": "540a4352c7be10eefb05846b475bed13147d982dfb2c70335127b070b0bddd4e"
+            "url": "https://github.com/pamburus/termframe/releases/download/v0.11.1/termframe-windows-arm64.zip",
+            "hash": "8f078fc5a0fdfdd8480a6ab5c52a73af7c2790d833046ce1f0c99680997bd1f5"
         }
     },
     "extract_to": "app",

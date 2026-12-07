@@ -1,5 +1,5 @@
 {
-    "version": "1.5.4",
+    "version": "1.5.11",
     "description": "一款极速、隐私优先的 Windows 智能启动器，精通拼音与模糊匹配；可选本地 AI 语义检索，让错字与意图搜索也能秒速直达 | A Windows smart launcher that understands your typing. It excels at Pinyin and fuzzy matching, and can optionally add AI semantic understanding—so typos and vague queries still get instant results",
     "homepage": "https://zerolaunch.ghost-him.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.4/zerolaunch-rs_1.5.4_x64_en-US.msi#/dl.msi_",
-            "hash": "9a67368aa7ff42005d6b27a75d1744b7ab30a33ae370b564bfe275cadf4e493d"
+            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.11/zerolaunch-rs_1.5.11_x64_en-US.msi#/dl.msi_",
+            "hash": "5ad2f7c910bcfefedda5236053c7958e18b5bb02be8939b5ef8f61a618de1bf7"
         },
         "arm64": {
-            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.4/zerolaunch-rs_1.5.4_arm64_en-US.msi#/dl.msi_",
-            "hash": "91c394aca43e147557597f6dc1bd31b4721400d53e345149fe96eb08c0477b60"
+            "url": "https://github.com/ghost-him/ZeroLaunch-rs/releases/download/v1.5.11/zerolaunch-rs_1.5.11_arm64_en-US.msi#/dl.msi_",
+            "hash": "e6e88e6d2d136716e08e4bc4de2c66f6fe313abc18ef8cf62c3b599db8d7c4ee"
         }
     },
     "location": "$env:ProgramFiles\\zerolaunch-rs",

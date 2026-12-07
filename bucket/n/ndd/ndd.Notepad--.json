@@ -1,5 +1,5 @@
 {
-    "version": "3.9.2",
+    "version": "3.9.3",
     "description": "一个文本编辑器 | A text editor",
     "homepage": "https://github.com/cxasm/notepad--",
     "license": {
@@ -7,11 +7,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cxasm/notepad--/releases/download/notepad-v3.9.2/Notepad--v3.9.2-win10-portable.zip",
-            "hash": "68e95ba7b5f97e98e60ef571ecd8a1e99f7a88052e99cabc4bf25eb7b1eae910"
+            "url": "https://github.com/cxasm/notepad--/releases/download/notepad-v3.9.3/Notepad--v3.9.3-win10-portable.zip",
+            "hash": "d4d40d691499582af426153e1ec5891547fe73a722b69fa00ef8f0429fe702df"
         }
     },
-    "extract_dir": "Notepad--v3.9.2-win10-portable",
+    "extract_dir": "Notepad--v3.9.3-win10-portable",
     "extract_to": "app",
     "bin": "app\\Notepad--.exe",
     "shortcuts": [

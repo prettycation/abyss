@@ -1,12 +1,12 @@
 {
-    "version": "0.14.0",
+    "version": "0.16.0",
     "description": "使用 PowerShell 编写 WinUI 3 脚本 | Scripting WinUI 3 with PowerShell",
     "homepage": "https://github.com/mdgrs-mei/WinUIShell",
     "license": {
         "identifier": "MIT"
     },
-    "url": "https://cdn.powershellgallery.com/packages/winuishell.0.14.0.nupkg",
-    "hash": "8e5aeffeecbb62e83ffcadafbb7584113f47968fe45bd86ab6799b12294cc976",
+    "url": "https://cdn.powershellgallery.com/packages/winuishell.0.16.0.nupkg",
+    "hash": "4a494707094a255f61b8a43170b32ad5b05fde33dde83d844908150f0789a4eb",
     "psmodule": {
         "name": "WinUIShell"
     },

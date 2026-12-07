@@ -1,5 +1,5 @@
 {
-    "version": "5.0.13",
+    "version": "5.5.2",
     "description": "免费开源的 Markdown 编辑器，支持实时预览、数学公式、图表绘制与文件导出 | Free, open-source Markdown editor with live preview, math, diagrams and export",
     "homepage": "https://solomd.app",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhitongblog/solomd/releases/download/v5.0.13/SoloMD_5.0.13_x64-portable.zip",
-            "hash": "9ddd6c4b4c48a64afda8ba1df95c8fe2a09bf2bd7302e31533ee4e4893d605d1"
+            "url": "https://github.com/zhitongblog/solomd/releases/download/v5.5.2/SoloMD_5.5.2_x64-portable.zip",
+            "hash": "af97d65d95e5da95d5d98dd73e722cdb0bca65366ab1a1d91cf248a037652008"
         },
         "arm64": {
-            "url": "https://github.com/zhitongblog/solomd/releases/download/v5.0.13/SoloMD_5.0.13_arm64-portable.zip",
-            "hash": "37baf2adc99419eb486cc06a74240e8b5339642fd5d336be72122905c8e697ca"
+            "url": "https://github.com/zhitongblog/solomd/releases/download/v5.5.2/SoloMD_5.5.2_arm64-portable.zip",
+            "hash": "818dcae880f53ad023ab349c00e324351546448954f4b2214902d899078640ab"
         }
     },
     "extract_to": "app",

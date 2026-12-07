@@ -1,5 +1,5 @@
 {
-    "version": "12.16",
+    "version": "13.0",
     "description": "一个使用埃拉托斯特尼筛法生成质数的命令行程序 | A command-line program that generates primes using the sieve of Eratosthenes algorithm",
     "homepage": "https://github.com/kimwalisch/primesieve",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kimwalisch/primesieve/releases/download/v12.16/primesieve-12.16-win-x64.zip",
-            "hash": "e8a2263790eca6845512d0f474e686f25d23b85d690901ea5149df61d0586425"
+            "url": "https://github.com/kimwalisch/primesieve/releases/download/v13.0/primesieve-13.0-win-x64.zip",
+            "hash": "e7118227e9b84e2b3c4bbbbb7001c797e631162bbc62c42b0c748437b5eb6de0"
         },
         "arm64": {
-            "url": "https://github.com/kimwalisch/primesieve/releases/download/v12.16/primesieve-12.16-win-arm64.zip",
-            "hash": "f405cbc7675c833702967fde5c547826a83e102182cb5e308ecb5973fee1bfd0"
+            "url": "https://github.com/kimwalisch/primesieve/releases/download/v13.0/primesieve-13.0-win-arm64.zip",
+            "hash": "199b321af4a44aed1ca443b31faeae16069dec728551bb1038fa23da6f1fdbb9"
         }
     },
     "extract_to": "app",

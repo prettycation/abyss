@@ -1,5 +1,5 @@
 {
-    "version": "0.9.7",
+    "version": "0.11.4",
     "description": "功能全面的 JavaScript 工具包，旨在增强 Node.js 的功能，而不是试图取代它 | The all-in-one JavaScript toolkit that augments Node.js instead of trying to replace it",
     "homepage": "https://nubjs.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.9.7/nub-win32-x64.zip",
-            "hash": "087dc9a0fcca2254bb9d799dc7435f3b88eb7ba7d365e66c43091bcf7c1f5886"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-win32-x64.zip",
+            "hash": "16aa0667bc9df269487b68a783222845d953e0ced7cb016c239565ede2a5e4a2"
         },
         "arm64": {
-            "url": "https://github.com/nubjs/nub/releases/download/v0.9.7/nub-win32-arm64.zip",
-            "hash": "325614b343d983b038932fb6554eaefb5838bdc127b8a05b722d1a0d3fd77e95"
+            "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-win32-arm64.zip",
+            "hash": "ff58f18d29347d23207901a668630ae5fda8807677ab8cd366cefaaac4e2b277"
         }
     },
     "extract_to": "app",

@@ -1,5 +1,5 @@
 {
-    "version": "3.3.0.81",
+    "version": "3.3.2.88",
     "description": "Z-Library —— 世界上最大的电子书图书馆 | Z-Library - the world's largest e-book library",
     "homepage": "https://go-to-library.sk",
     "license": {
@@ -8,7 +8,7 @@
     "architecture": {
         "64bit": {
             "url": "https://s3proxy-alp.cdn-zlib.sk/swfs_second_public_files/soft/desktop/Z-Library-latest.exe",
-            "hash": "e3ec416653cb37e2476101f77be115fdac8bdb5298c6db7628955530ffcaf32a"
+            "hash": "95679a8678e8adfc959bb7d3db1969e820dc4eb4553e131be47000d3d0b39e01"
         }
     },
     "shortcuts": [

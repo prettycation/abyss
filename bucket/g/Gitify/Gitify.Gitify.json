@@ -1,5 +1,5 @@
 {
-    "version": "7.10.0",
+    "version": "8.3.0",
     "description": "菜单栏上的 GitHub 通知 | GitHub notifications on your menu bar",
     "homepage": "https://gitify.io",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gitify-app/gitify/releases/download/v7.10.0/Gitify-Setup-7.10.0.exe",
-            "hash": "1fe74a9d05200bdb2b90ca08c16b1a34cbe30411f2833f5692978edd2a85b6c2"
+            "url": "https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-Setup-8.3.0.exe",
+            "hash": "26ef09708bc92006636ac7e41ee29dafc1940f5c4a80b4b796b4b7205661093a"
         }
     },
     "shortcuts": [

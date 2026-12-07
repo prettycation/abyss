@@ -1,5 +1,5 @@
 {
-    "version": "2.57.0",
+    "version": "2.61.0",
     "description": "面向终端的 DeepSeek 原生 AI 编码智能体 | A DeepSeek-native AI coding agent for your terminal",
     "homepage": "https://reasonix.io",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.57.0/reasonix-windows-amd64.zip",
-            "hash": "67aac2edce218e2243de271af73754b60ab8e56cdc1f454a5ba5d7ace76a55f5"
+            "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-amd64.zip",
+            "hash": "50062ac360a5d2351f0568b700cab90eda6d57b2329c43809e37c5bbb02284ac"
         },
         "arm64": {
-            "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.57.0/reasonix-windows-arm64.zip",
-            "hash": "7027dd367fbd41bc174a16918fe3a932b3dbe0cf72a8bf19725c99b9d235daaf"
+            "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/download/v2.61.0/reasonix-windows-arm64.zip",
+            "hash": "ea9966ea0beb3bf03b806898b650cfb649239b828819545eeafa006aef48977b"
         }
     },
     "extract_to": "app",

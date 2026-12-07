@@ -1,5 +1,5 @@
 {
-    "version": "1.2.7",
+    "version": "1.3.0",
     "description": "三元语法索引 grep — 适用于大型代码库的快速正则表达式搜索 | Trigram-indexed grep — fast regex search for large codebases",
     "homepage": "https://github.com/microsoft/tgrep",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/tgrep/releases/download/v1.2.7/tgrep-v1.2.7-x86_64-pc-windows-msvc.zip",
-            "hash": "62023fbe6ac26a9bb85ab524dd0ecb6ab2c113f975659109eb9a70f5f51cbe31"
+            "url": "https://github.com/microsoft/tgrep/releases/download/v1.3.0/tgrep-v1.3.0-x86_64-pc-windows-msvc.zip",
+            "hash": "0befae89d8bd6d126601214bf723e2210cac21eb87cc8d9f771979e193e190c0"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/tgrep/releases/download/v1.2.7/tgrep-v1.2.7-aarch64-pc-windows-msvc.zip",
-            "hash": "ea03c4c2f2a4c4282ae34e99a198242bc9362f63c8d963d3f58cc67529205b52"
+            "url": "https://github.com/microsoft/tgrep/releases/download/v1.3.0/tgrep-v1.3.0-aarch64-pc-windows-msvc.zip",
+            "hash": "91c8566e12c317822fd0cb2b181997069644e70a3c337d9bac004eef9710565a"
         }
     },
     "extract_to": "app",

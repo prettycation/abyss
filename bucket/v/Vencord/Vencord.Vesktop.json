@@ -1,5 +1,5 @@
 {
-    "version": "1.6.8",
+    "version": "1.7.2",
     "description": "一款定制化 Discord 应用，旨在为你提供更出色的性能表现 | A custom Discord App aiming to give you better performance",
     "homepage": "https://vesktop.dev",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vencord/Vesktop/releases/download/v1.6.8/Vesktop-Setup-1.6.8.exe",
-            "hash": "2b46707c2c9e780e7d41d376fe810687a6252a65a320c6e1e3deb63966702ea5"
+            "url": "https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-Setup-1.7.2.exe",
+            "hash": "722bc37cc3fab3ac514e507b2711c03869ff44c33621d98aa15d538288a19ffc"
         },
         "arm64": {
-            "url": "https://github.com/Vencord/Vesktop/releases/download/v1.6.8/Vesktop-Setup-1.6.8.exe",
-            "hash": "2b46707c2c9e780e7d41d376fe810687a6252a65a320c6e1e3deb63966702ea5"
+            "url": "https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-Setup-1.7.2.exe",
+            "hash": "722bc37cc3fab3ac514e507b2711c03869ff44c33621d98aa15d538288a19ffc"
         }
     },
     "shortcuts": [

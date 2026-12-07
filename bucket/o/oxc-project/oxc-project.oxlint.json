@@ -1,5 +1,5 @@
 {
-    "version": "1.91.0",
+    "version": "1.97.0",
     "description": "一款高性能 JavaScript 和 TypeScript 代码检查工具 | A high-performance linter for JavaScript and TypeScript",
     "homepage": "https://oxc.rs/docs/guide/usage/linter.html",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.91.0/oxlint-x86_64-pc-windows-msvc.zip",
-            "hash": "4efaa69fb5e453a587d9b4ba21d87a525a353362dfd787bccb3e6ed754f4e0e8",
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-x86_64-pc-windows-msvc.zip",
+            "hash": "0097705e1e54856565b37f09a36af6b67166f07db9dbcc607a3a440768961268",
             "bin": [
                 [
                     "app\\oxlint-x86_64-pc-windows-msvc.exe",
@@ -17,8 +17,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.91.0/oxlint-aarch64-pc-windows-msvc.zip",
-            "hash": "c8e372e1d40b75bcc2693169d92d96db33391f1a6fa323bd2f412852acc0831d",
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.97.0/oxlint-aarch64-pc-windows-msvc.zip",
+            "hash": "45d377af571828002669f0342a4538b60e41d23fb1e36ad45a0679f7fe950396",
             "bin": [
                 [
                     "app\\oxlint-aarch64-pc-windows-msvc.exe",

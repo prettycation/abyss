@@ -1,5 +1,5 @@
 {
-    "version": "3.4.0",
+    "version": "3.4.3",
     "description": "一个可在你的电脑上运行的网络文件服务器 | A web file server to run on your computer",
     "homepage": "https://github.com/rejetto/hfs",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rejetto/hfs/releases/download/v3.4.0/hfs-windows-x64-3.4.0.zip",
-            "hash": "8e68f5df65d0fb872bbcfe3a9b38f3fb6b11e613c52ddd9cc3493ee4fa883743"
+            "url": "https://github.com/rejetto/hfs/releases/download/v3.4.3/hfs-windows-x64-3.4.3.zip",
+            "hash": "728184d2c6a32fef5dfbd4d7f98ce20e67d1d92ce78c8ada660b876dec3c3b6c"
         }
     },
     "extract_to": "app",

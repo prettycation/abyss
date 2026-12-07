@@ -1,5 +1,5 @@
 {
-    "version": "5.1.0",
+    "version": "5.3.1",
     "description": "终端中的网易云音乐播放器 | A netease music player in terminal",
     "homepage": "https://github.com/go-musicfox/go-musicfox",
     "license": {
@@ -7,14 +7,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.1.0/go-musicfox_5.1.0_windows_amd64.zip",
-            "hash": "a931153dfbe7eb90493a3980094a68485ce131edc2e2893d5431b139c3b34be3",
-            "extract_dir": "go-musicfox_5.1.0_windows_amd64"
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_windows_amd64.zip",
+            "hash": "4eafe1c13e3542660ab236547a0b04576cf3c2016285f6376c0d2a1d74472c8a",
+            "extract_dir": "go-musicfox_5.3.1_windows_amd64"
         },
         "arm64": {
-            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.1.0/go-musicfox_5.1.0_windows_arm64.zip",
-            "hash": "e6a8d61053a1f94028c49b4daae062d8739ac8d375c98fcf8cb0e912e202e4af",
-            "extract_dir": "go-musicfox_5.1.0_windows_arm64"
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.1/go-musicfox_5.3.1_windows_arm64.zip",
+            "hash": "1afcf3b416dad270c3f9aa2c3cc4c1d42c890c3689e0c72fdb8a246df2d801d6",
+            "extract_dir": "go-musicfox_5.3.1_windows_arm64"
         }
     },
     "extract_to": "app",

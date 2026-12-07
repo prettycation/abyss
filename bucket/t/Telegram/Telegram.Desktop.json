@@ -1,5 +1,5 @@
 {
-    "version": "7.3.5",
+    "version": "7.5.1",
     "description": "一款基于云的移动端与桌面端通讯应用，主打安全性与运行速度 | A cloud-based mobile and desktop messaging app with a focus on security and speed",
     "homepage": "https://desktop.telegram.org",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.3.5/td-setup-win-x64-7.3.5.exe",
-            "hash": "a1884276d06cb33c459fa0a82887599d42bdeaa62cf8e077a39e57a325ed5454"
+            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-x64-7.5.1.exe",
+            "hash": "11e4df4e5efbaa05808f755be15717d22c8c09551bb270ed31d8a87dd2982336"
         },
         "arm64": {
-            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.3.5/td-setup-win-arm-7.3.5.exe",
-            "hash": "4aa536944371d1321eb7ed01e419905f2502e01157865374957bbf5dc6b147ed"
+            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.1/td-setup-win-arm-7.5.1.exe",
+            "hash": "ee5f4c39438c7c1f770da0b480eda225ff743c80addb34d352e75fa02d44a9d5"
         }
     },
     "shortcuts": [

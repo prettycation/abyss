@@ -1,5 +1,5 @@
 {
-    "version": "4.0.25",
+    "version": "4.0.49",
     "description": "适用于 Claude Code、Codex、OpenCode、OpenClaw 以及 Gemini CLI 的全方位管理工具 | The All-in-One Manager for Claude Code, Codex, OpenCode, OpenClaw & Gemini CLI",
     "homepage": "https://ccswitch.io",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows-Portable.zip",
-            "hash": "154c86238521b594f83d2b2431e2026c2b49d72c4406b000a46e97bc58b682e2"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.49/CC-Switch-v4.0.49-Windows-Portable.zip",
+            "hash": "adcface9a5fa4c36128c16bf85145aa114d210200dcb40b36440653190feab12"
         },
         "arm64": {
-            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.25/CC-Switch-v4.0.25-Windows-arm64-Portable.zip",
-            "hash": "32dee8c45275d8cab2c7510ee24e88dac428c1147fee615e46126d3e5c5e30bd"
+            "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.49/CC-Switch-v4.0.49-Windows-arm64-Portable.zip",
+            "hash": "e1b28e7b558af3970bb34f7a2a3c3ff17719134807795e6cb7ae0866e0c3a110"
         }
     },
     "extract_to": "app",

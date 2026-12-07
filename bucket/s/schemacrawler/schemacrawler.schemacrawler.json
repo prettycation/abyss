@@ -1,5 +1,5 @@
 {
-    "version": "18.0.1",
+    "version": "18.0.4",
     "description": "免费的数据库模式发现与理解工具 | Free database schema discovery and comprehension tool",
     "homepage": "https://www.schemacrawler.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.0.1/SchemaCrawler-18.0.1.msi#/dl.msi_",
-            "hash": "702c5ecf96657adaf2368ed7b1583c4583e0aeaf48d22f4c0db89eebda028c64"
+            "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.0.4/SchemaCrawler-18.0.4.msi#/dl.msi_",
+            "hash": "929ae03ca95caf92b046858e170d92a25a7ab2fdf33b2115a091289bab31b602"
         }
     },
     "location": "$env:ProgramFiles\\SchemaCrawler",

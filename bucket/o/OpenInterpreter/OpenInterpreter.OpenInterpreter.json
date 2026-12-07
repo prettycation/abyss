@@ -1,5 +1,5 @@
 {
-    "version": "0.0.59",
+    "version": "0.0.71",
     "description": "专为低成本模型优化的代码智能体 | A coding agent optimized for low-cost models",
     "homepage": "http://openinterpreter.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.59/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "d938647ef593a6aea64a8cb3a541f71d9a7c49179495b8eb13a29017a65e7085"
+            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "c0abefdaa4ab59672b7e2d2a768f526e428976c1b5ed9f8b558ab17f2e809114"
         },
         "arm64": {
-            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.59/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "ea414a447a6366d7e0def81c1bf40e3392062c31cbb5480d6a5056f8676d02c8"
+            "url": "https://github.com/openinterpreter/openinterpreter/releases/download/rust-v0.0.71/open-interpreter-package-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "95482bbc8f78cc1594721b9fadc792a92dcc6efc2ef521da11e8a9cd10dc65de"
         }
     },
     "extract_to": "app",

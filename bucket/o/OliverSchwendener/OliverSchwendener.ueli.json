@@ -1,5 +1,5 @@
 {
-    "version": "9.29.1",
+    "version": "9.29.2",
     "description": "跨平台的按键启动器 | Cross-Platform Keystroke Launcher",
     "homepage": "https://ueli.app",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oliverschwendener/ueli/releases/download/v9.29.1/Ueli-Setup-9.29.1.exe",
-            "hash": "d60b26136b5c08362c51c1863ff3be545b34e46366cbc6ff602e8fbe9bbca166"
+            "url": "https://github.com/oliverschwendener/ueli/releases/download/v9.29.2/Ueli-Setup-9.29.2.exe",
+            "hash": "7808d051b8b80f2833f8c694481146c5cdc561d6b459a26d400d2d9fe24b63b5"
         }
     },
     "shortcuts": [

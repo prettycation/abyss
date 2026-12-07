@@ -1,5 +1,5 @@
 {
-    "version": "0.5.0",
+    "version": "0.7.2",
     "description": "基于 Qwen3-TTS 的开源语音合成平台 | The open-source voice synthesis studio powered by Qwen3-TTS",
     "homepage": "https://voicebox.sh",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jamiepine/voicebox/releases/download/v0.5.0/Voicebox_0.5.0_x64-setup.exe",
-            "hash": "eaf5410e77946f3a76388270112bfc72925dc9d4c305b891ba600b583bc8b3b8"
+            "url": "https://github.com/jamiepine/voicebox/releases/download/v0.7.2/Voicebox_0.7.2_x64-setup.exe",
+            "hash": "cf5b18273848596a9d524b86a524096ae5b1b142a94771ba97e085481795dc73"
         }
     },
     "shortcuts": [

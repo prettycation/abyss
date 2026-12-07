@@ -1,5 +1,5 @@
 {
-    "version": "3.5.10",
+    "version": "3.5.12",
     "description": "一款适用于漏洞赏金、渗透测试和红队演练的安全工具 | A Security Tool for Bug Bounty, Pentest and Red Teaming",
     "homepage": "https://github.com/zan8in/afrog",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zan8in/afrog/releases/download/v3.5.10/afrog_3.5.10_windows_amd64.zip",
-            "hash": "7b7fe5b7bf565a6872e756b76f176e77aabfa43888ad21b4497fe9be5e00b83c"
+            "url": "https://github.com/zan8in/afrog/releases/download/v3.5.12/afrog_3.5.12_windows_amd64.zip",
+            "hash": "d4281b5e600ab3441182245994153fb73a78507d794c6e89aa13b2d0598bda1b"
         },
         "arm64": {
-            "url": "https://github.com/zan8in/afrog/releases/download/v3.5.10/afrog_3.5.10_windows_arm64.zip",
-            "hash": "c41c197fc86c100fe155544e2a7c4cbb69ea53bb8f5c176dd92f7c6c2bdf8c9a"
+            "url": "https://github.com/zan8in/afrog/releases/download/v3.5.12/afrog_3.5.12_windows_arm64.zip",
+            "hash": "13c9efca6cbe52969a3d338ba2a32efc8ec7d87a31313ea0f196b1b16ce70ef0"
         }
     },
     "extract_to": "app",

@@ -1,5 +1,5 @@
 {
-    "version": "1.33.0",
+    "version": "1.34.1",
     "description": "一款小巧、高效、低内存占用、无依赖、跨平台的电子邮件测试工具及面向开发者的 API | A small, fast, low memory, zero-dependency, multi-platform email testing tool & API for developers",
     "homepage": "https://mailpit.axllent.org",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/axllent/mailpit/releases/download/v1.33.0/mailpit-windows-amd64.zip",
-            "hash": "47122dd828ff80dcaef62b2952c478b178afadadf066c990489608e537121bfd"
+            "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-windows-amd64.zip",
+            "hash": "6a562cb4d37d5806fa024e0614de7513e0b132934d47bd9b249bed1ff31eced3"
         },
         "arm64": {
-            "url": "https://github.com/axllent/mailpit/releases/download/v1.33.0/mailpit-windows-arm64.zip",
-            "hash": "467c480c53d9f29626326f6187acceaaa6131204e632f638fa1d40ef1c578dea"
+            "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-windows-arm64.zip",
+            "hash": "068687040bb9eb7deaf626406e73cec0ad139bd34079de10b5c8a7c2d737c822"
         }
     },
     "extract_to": "app",

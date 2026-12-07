@@ -1,5 +1,5 @@
 {
-    "version": "2.19.3",
+    "version": "2.20.2",
     "description": "LiveKit 的命令行界面 | Command line interface to LiveKit",
     "homepage": "https://livekit.io",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.19.3/lk_2.19.3_windows_amd64.zip",
-            "hash": "ed46adcca5d570ceebf0a6fd1bb25439fd37c0a0863fd1db6671f2689d9f6924"
+            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.2/lk_2.20.2_windows_amd64.zip",
+            "hash": "1339b99077c565f2d713caac3342956bca94357ab8d56ab2c6196a6c60cdcb9a"
         },
         "arm64": {
-            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.19.3/lk_2.19.3_windows_arm64.zip",
-            "hash": "97a4d3bdbc02441ea1658c2cc7e5a7d987571d3cdde4dea6b7f4f902f1742a12"
+            "url": "https://github.com/livekit/livekit-cli/releases/download/v2.20.2/lk_2.20.2_windows_arm64.zip",
+            "hash": "bd40aae1786e2130a78ea9f8404c5dfd2cfe8e53827e6c08b717960bc70a8a24"
         }
     },
     "extract_to": "app",

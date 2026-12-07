@@ -1,5 +1,5 @@
 {
-    "version": "1.8.1",
+    "version": "1.9.3",
     "description": "图吧工具箱 winUI3 版，现代化的 PC 硬件检测与系统维护工具集 | Modern toolkit for PC hardware detection and system maintenance",
     "homepage": "https://tubawinui3.cn",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.8.1/TubaWinUi3_Setup_1.8.1_x64.exe",
-            "hash": "b76ddb54ecc785fa423e4e494ed3757f5c792a040f21e6123209fa55ba467dc9"
+            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_x64.exe",
+            "hash": "d33b8498e6392703400f71264d256978556491dfab279372d699df2543df9b88"
         },
         "arm64": {
-            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.8.1/TubaWinUi3_Setup_1.8.1_arm64.exe",
-            "hash": "6e383300d4e98936781eea1c08dee7715967960d46ed8023d9ff4f587098b0e5"
+            "url": "https://github.com/luolangaga/tubatools/releases/download/v1.9.3/TubaWinUi3_Setup_1.9.3_arm64.exe",
+            "hash": "33a0c273b66fced2ae4ef75e5e99b66d045292a94962c576fb3f9eb299204fa9"
         }
     },
     "shortcuts": [

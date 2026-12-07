@@ -1,5 +1,5 @@
 {
-    "version": "0.5.4",
+    "version": "0.5.27",
     "description": "为 fly.io 服务提供的命令行工具 | Command line tools for fly.io services",
     "homepage": "https://fly.io",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.4/flyctl_0.5.4_Windows_x86_64.zip",
-            "hash": "61ed097e999e37738bb5a63b0eca32a50d7b25ff2ee6099afe5ab7d522e7c647"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.27/flyctl_0.5.27_Windows_x86_64.zip",
+            "hash": "f9aabb54a6dd8003ef134d66f352845298902a864909727628dff2902ed915d3"
         },
         "arm64": {
-            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.4/flyctl_0.5.4_Windows_arm64.zip",
-            "hash": "9fb65fc492d820258dada3c97fad9061f0bd96829560f45b714a90d573b2317e"
+            "url": "https://github.com/superfly/flyctl/releases/download/v0.5.27/flyctl_0.5.27_Windows_arm64.zip",
+            "hash": "77446b9dc5fdfd8946eab4022fba89577eed19e880b556f45d21c837584dcf19"
         }
     },
     "extract_to": "app",

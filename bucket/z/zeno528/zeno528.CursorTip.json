@@ -1,5 +1,5 @@
 {
-    "version": "1.5.2",
+    "version": "1.6.2",
     "description": "轻量 Windows 桌面状态提示工具，在屏幕上实时显示键盘状态和剪贴板操作反馈 | A lightweight Windows desktop status prompt tool that displays real-time keyboard status and clipboard operation feedback on the screen",
     "homepage": "https://github.com/zeno528/CursorTip",
     "license": {
@@ -7,14 +7,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zeno528/CursorTip/releases/download/v1.5.2/CursorTip_v1.5.2.zip",
-            "hash": "cf2cf68f6fa9f4a51afb5ff35e88b7450686cf77c0a7d73f5e86e4a99a0a1662"
+            "url": "https://github.com/zeno528/CursorTip/releases/download/v1.6.2/CursorTip_v1.6.2.zip",
+            "hash": "7d0e59d1d5f11443de1701a0846340bb2f8e63e2265cb36741aecdfa8cbdcc96"
         }
     },
     "extract_to": "app",
     "shortcuts": [
         [
-            "app\\CursorTip_v1.5.2.exe",
+            "app\\CursorTip_v1.6.2.exe",
             "CursorTip"
         ]
     ],

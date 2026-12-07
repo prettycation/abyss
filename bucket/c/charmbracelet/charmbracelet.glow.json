@@ -1,5 +1,5 @@
 {
-    "version": "3.0.0",
+    "version": "3.1.0",
     "description": "一款基于终端的 markdown 阅读器 | A terminal based markdown reader",
     "homepage": "https://github.com/charmbracelet/glow",
     "license": {
@@ -7,9 +7,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/charmbracelet/glow/releases/download/v3.0.0/glow_3.0.0_Windows_x86_64.zip",
-            "hash": "d8907e07436ecbb6738bc0e3bbf8aa6159e351f95082e9db3c3fc4200086f809",
-            "extract_dir": "glow_3.0.0_Windows_x86_64"
+            "url": "https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_x86_64.zip",
+            "hash": "343b25c1d1942b42713822a5fcfdfe39fba2eb9059e190729c5d45e0307990ff",
+            "extract_dir": "glow_3.1.0_Windows_x86_64"
         }
     },
     "extract_to": "app",

@@ -1,5 +1,5 @@
 {
-    "version": "0.12.0",
+    "version": "0.15.0",
     "description": "开源的新一代版本控制系统 | Next-generation, open source version control system",
     "homepage": "https://lore.org",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EpicGames/lore/releases/download/v0.12.0/lore-v0.12.0-x86_64-pc-windows-msvc.zip",
-            "hash": "1cad5599cc2d02d93b6fe917d7ee856194601f67d3520c26220b789e25982e52"
+            "url": "https://github.com/EpicGames/lore/releases/download/v0.15.0/lore-v0.15.0-x86_64-pc-windows-msvc.zip",
+            "hash": "c5cf10c6927a88aa39bb61c7cf280dc0daf30549d60bc46dc4e8305bc71a9442"
         }
     },
     "extract_to": "app",

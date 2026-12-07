@@ -1,12 +1,12 @@
 {
-    "version": "0.4.1",
+    "version": "0.7.2",
     "description": "基于 Avalonia 构建、适用于 PowerShell 的跨平台桌面图形用户界面框架 | Cross-platform Desktop GUI framework for PowerShell powered by Avalonia",
     "homepage": "https://github.com/mdgrs-mei/GliderUI",
     "license": {
         "identifier": "MIT"
     },
-    "url": "https://cdn.powershellgallery.com/packages/gliderui.0.4.1.nupkg",
-    "hash": "0dba3427f213186829aa162200f03f506a4efde00eb4e8b51e0b6a95796ad184",
+    "url": "https://cdn.powershellgallery.com/packages/gliderui.0.7.2.nupkg",
+    "hash": "a59c282474ebc759f2256adfc1416866fad0ac4a70f91a8f0d1e641304184418",
     "psmodule": {
         "name": "GliderUI"
     },

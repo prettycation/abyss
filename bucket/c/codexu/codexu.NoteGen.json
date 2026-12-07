@@ -1,5 +1,5 @@
 {
-    "version": "0.39.2",
+    "version": "0.40.1",
     "description": "一款跨平台的 Markdown AI 笔记软件 | A cross-platform Markdown AI note-taking software",
     "homepage": "https://notegen.top",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.39.2/NoteGen_0.39.2_x64-setup.exe",
-            "hash": "283f73a39fdf06259b45e9a7915519fd30815f06bd0cc91b67d446fdadaa0b45"
+            "url": "https://github.com/codexu/note-gen/releases/download/note-gen-v0.40.1/NoteGen_0.40.1_x64-setup.exe",
+            "hash": "22b61bbce134a38e3d2f62233006b5c872beea1e1d12a2f8dba7ccd022e95d30"
         }
     },
     "shortcuts": [

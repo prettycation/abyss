@@ -1,5 +1,5 @@
 {
-    "version": "0.8.1",
+    "version": "0.8.7",
     "description": "一个轻量级、低内存占用的 SSH / 终端客户端 | A lightweight, low-memory SSH / terminal client",
     "homepage": "https://github.com/jeff141/meatshell",
     "license": {
@@ -7,9 +7,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jeff141/meatshell/releases/download/v0.8.1/meatshell-v0.8.1-windows-x86_64.zip",
-            "hash": "da6a4cceff2671f2bb758f724c4a620064d1e2bc2f144e6e8966ab2d81f5ea3c",
-            "extract_dir": "meatshell-v0.8.1-windows-x86_64"
+            "url": "https://github.com/jeff141/meatshell/releases/download/v0.8.7/meatshell-v0.8.7-windows-x86_64.zip",
+            "hash": "7b2374d6cd388ea78b351323208c169c528a5db71f4d444276b6c168c67090c8",
+            "extract_dir": "meatshell-v0.8.7-windows-x86_64"
         }
     },
     "extract_to": "app",

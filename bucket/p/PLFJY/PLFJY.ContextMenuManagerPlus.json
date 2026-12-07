@@ -1,5 +1,5 @@
 {
-    "version": "1.7.12",
+    "version": "1.9.1",
     "description": "一个 Windows 的右键菜单管理工具 | Windows context menu management tool",
     "homepage": "https://github.com/PLFJY/ContextMenuMgr",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.7.12/ContextMenuMgrPlus-1.7.12-x64-self-contained-Setup.exe",
-            "hash": "2ac3341465b22dbb8a086afcff82a916bb16148325a36b166b1c80e6054320ee"
+            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.9.1/ContextMenuMgrPlus-1.9.1-x64-self-contained-Setup.exe",
+            "hash": "6024e4b93a4163c904ab58b29bd0ee0522524b48636211e129fa630c66b8b00f"
         },
         "arm64": {
-            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.7.12/ContextMenuMgrPlus-1.7.12-arm64-self-contained-Setup.exe",
-            "hash": "968f3f8cadaa43f2b4df8e432db915bb0e4672634048aab28e2037f5dce8dea7"
+            "url": "https://github.com/PLFJY/ContextMenuMgr/releases/download/v1.9.1/ContextMenuMgrPlus-1.9.1-arm64-self-contained-Setup.exe",
+            "hash": "05770151a3ac7b18dbb04a60854fb91a2a799d3614dd917e3fdff80d00d0de49"
         }
     },
     "shortcuts": [

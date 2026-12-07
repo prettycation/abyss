@@ -1,5 +1,5 @@
 {
-    "version": "6.2.43",
+    "version": "6.6.6",
     "description": "FFmpegFreeUI (3FUI) - ffmpeg 在 Windows 上的轻度专业交互外壳 | FFmpegFreeUI (3FUI) - A lightweight professional interactive shell for ffmpeg on Windows",
     "homepage": "https://github.com/Lake1059/FFmpegFreeUI",
     "license": {
@@ -13,12 +13,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.2.43/FFmpegFreeUI.x64.exe#/FFmpegFreeUI.exe",
-            "hash": "5fe9f1adeb921cd9f22e496fb41258bfd83e2a510792382a946f34f4a54eda6c"
+            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.6/FFmpegFreeUI.x64.exe#/FFmpegFreeUI.exe",
+            "hash": "1fe472623732c584da1ab8987ed1bb59cba1a308961c16b064acfa1efd1d0dd4"
         },
         "arm64": {
-            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.2.43/FFmpegFreeUI.arm64.exe#/FFmpegFreeUI.exe",
-            "hash": "b077bc955e76ffc8c7b7e427cd269778309c4d445f516c251daa438b67cf7b04"
+            "url": "https://github.com/Lake1059/FFmpegFreeUI/releases/download/6.6.6/FFmpegFreeUI.arm64.exe#/FFmpegFreeUI.exe",
+            "hash": "91810032de80f9dbd551c5bd8514cd7ccb98ac071a9b1cffcdd3a782606314b9"
         }
     },
     "extract_to": "app",

@@ -1,5 +1,5 @@
 {
-    "version": "0.6.65",
+    "version": "0.6.78",
     "description": "轻量跨平台数据库客户端，支持100多种数据库 | lightweight cross-platform database client for 100+ databases",
     "homepage": "https://dbxio.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.65/DBX_0.6.65_x64-setup.exe",
-            "hash": "f957b20561d30bbc2de487f775bdc34918a640f7bb051a5b80e5f2d40a2aa5ec"
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_x64-setup.exe",
+            "hash": "6c57b3455de133c9d1c53e96277bec347f70d990058329c0ee1a6efc547a0fe9"
         },
         "arm64": {
-            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.65/DBX_0.6.65_arm64-setup.exe",
-            "hash": "23d9190c1927fe90f17ea0c45504db5b397c848ca81989dad443e35346674724"
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.78/DBX_0.6.78_arm64-setup.exe",
+            "hash": "eef934c86fa0747f37dcbbd644c7a9ef8daaa35272332e00983a819b7d8742d3"
         }
     },
     "shortcuts": [

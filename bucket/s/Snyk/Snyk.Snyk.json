@@ -1,5 +1,5 @@
 {
-    "version": "1.1308.4",
+    "version": "1.1309.1",
     "description": "Snyk CLI 会扫描并监控你的项目，以查找安全漏洞 | Snyk CLI scans and monitors your projects for security vulnerabilities",
     "homepage": "https://snyk.io",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/snyk/cli/releases/download/v1.1308.4/snyk-win.exe",
-            "hash": "0e8616a2ae07f370f4231263daf296a18c7780693c2ba7eccd302295f1e040f3"
+            "url": "https://github.com/snyk/cli/releases/download/v1.1309.1/snyk-win.exe",
+            "hash": "a9e5124a5b97484280d9f84891d331eb01f08b94d2ab4868ceda9a96a3d16627"
         }
     },
     "extract_to": "app",

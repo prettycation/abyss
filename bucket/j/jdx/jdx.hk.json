@@ -1,5 +1,5 @@
 {
-    "version": "2.11.1",
+    "version": "2.15.0",
     "description": "一个 Git 钩子管理器和项目代码检查工具 | A git hook manager and project linting tool",
     "homepage": "https://hk.jdx.dev",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jdx/hk/releases/download/v2.11.1/hk-x86_64-pc-windows-msvc.zip",
-            "hash": "60b925d9734cd6bec5fab78b9c825b39b2ad9b1c9d9f03b685423c2d21ae9a8c"
+            "url": "https://github.com/jdx/hk/releases/download/v2.15.0/hk-x86_64-pc-windows-msvc.zip",
+            "hash": "e0b0d9a7b95077800dcad75c46bcf29358c0ea908c9ebe151abac7b9a0cf97e9"
         },
         "arm64": {
-            "url": "https://github.com/jdx/hk/releases/download/v2.11.1/hk-aarch64-pc-windows-msvc.zip",
-            "hash": "d080df635a59590e19ac7062e0a975b520e5a8d35dc4e9217cea6784302f9ac0"
+            "url": "https://github.com/jdx/hk/releases/download/v2.15.0/hk-aarch64-pc-windows-msvc.zip",
+            "hash": "161dbfa7f53d8a3350739a2e0a497f4aa5006dcf2fc65e7ff13f73086dfe71fc"
         }
     },
     "extract_to": "app",

@@ -1,5 +1,5 @@
 {
-    "version": "1.28.0-pre",
+    "version": "1.32.0-pre",
     "description": "一款高性能的多人协作代码编辑器，由 Atom 和 Tree-sitter 的开发者打造 | A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter",
     "homepage": "https://zed.dev",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.28.0-pre/Zed-x86_64.exe",
-            "hash": "397af6100bac3dbb1ec4baabd599e634501ac72acb37abc7e6d0f25cfbfc4aa3"
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/Zed-x86_64.exe",
+            "hash": "9bf29c29748be48c0e0c7c9744a674f698ad4fb4be189124d98621b16df17b10"
         },
         "arm64": {
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.28.0-pre/Zed-aarch64.exe",
-            "hash": "31e9ec6f3b98e4baaf9ed1d56032ab0e4f1a18cc888bd98aec243ebc85f267a1"
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/Zed-aarch64.exe",
+            "hash": "9487066501a30b2e035d928ce0a650eb21e9734d77644240b730b025be57972e"
         }
     },
     "conflicts": [

@@ -1,5 +1,5 @@
 {
-    "version": "1.4.4",
+    "version": "1.4.5",
     "description": "一款轻量级、高性能的 Markdown 编辑器和 PDF 阅读器工具 | A highly responsive and extremely low-resource Markdown editor and PDF reader tool",
     "homepage": "https://flymd.llingfei.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/flyhunterl/flymd/releases/download/v1.4.4/flymd_1.4.4_x64-setup.exe",
-            "hash": "907276c8359b03ba5a22dcc4670eadb35af84453f1ebbc70958e78411f798b9e"
+            "url": "https://github.com/flyhunterl/flymd/releases/download/v1.4.5/flymd_1.4.5_x64-setup.exe",
+            "hash": "ed26d97d21ec0d78f8757fade43ed2af11ae72cba154552ac4df154070c95daf"
         }
     },
     "shortcuts": [

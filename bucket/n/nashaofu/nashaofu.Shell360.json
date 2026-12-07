@@ -1,5 +1,5 @@
 {
-    "version": "0.2.7",
+    "version": "0.2.9",
     "description": "一款跨平台的 SSH 和 SFTP 客户端 | A cross-platform SSH and SFTP client",
     "homepage": "https://nashaofu.github.io/shell360",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nashaofu/shell360/releases/download/v0.2.7/Shell360_0.2.7_x64-setup.exe",
-            "hash": "b307ae2b53daf0413ad837cd2ed088b6c26623a56f8f09d48815e433273997ab"
+            "url": "https://github.com/nashaofu/shell360/releases/download/v0.2.9/Shell360_0.2.9_x64-setup.exe",
+            "hash": "c6b1afe848bbd9e67745b2e5afdf2e32eb834478346c4da02986ee22fc906a2d"
         },
         "arm64": {
-            "url": "https://github.com/nashaofu/shell360/releases/download/v0.2.7/Shell360_0.2.7_arm64-setup.exe",
-            "hash": "fd999c3dbf7372a5f6413cf57808d02fde5203cefc34fcb90b4baeed322ea101"
+            "url": "https://github.com/nashaofu/shell360/releases/download/v0.2.9/Shell360_0.2.9_arm64-setup.exe",
+            "hash": "63b3bcc92406deb5a0001b53150f59a1b4c04c9db30628bb41a494e054da4a8c"
         }
     },
     "shortcuts": [

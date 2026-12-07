@@ -1,5 +1,5 @@
 {
-    "version": "2.0.2",
+    "version": "2.0.4",
     "description": "一个以隐私为首要原则的开源知识管理与协作平台 | A privacy-first, open-source platform for knowledge management and collaboration",
     "homepage": "https://logseq.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2.zip",
-            "hash": "3332383c730bf8c0bd6bda9d5c60b669399f3ce9a1bee688dda12bfaaa5457db"
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4.zip",
+            "hash": "13fc81b1f1f298a9135d67c19ca30431b88e26b88ca8becadb1bceaafcbe39d2"
         }
     },
     "extract_to": "app",

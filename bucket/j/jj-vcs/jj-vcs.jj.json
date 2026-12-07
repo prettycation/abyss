@@ -1,5 +1,5 @@
 {
-    "version": "0.47.0",
+    "version": "0.48.0",
     "description": "Jujutsu，又叫 jj，是一款既简单又强大的与 Git 兼容的版本控制系统 | Jujutsu, also called jj, is a Git-compatible VCS that is both simple and powerful",
     "homepage": "https://jj-vcs.dev",
     "license": {
@@ -10,12 +10,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jj-vcs/jj/releases/download/v0.47.0/jj-v0.47.0-x86_64-pc-windows-msvc.zip",
-            "hash": "dc9909dcb3c052271894aacdc5207149188143ebc70c4b277c9a4ac60db288de"
+            "url": "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-x86_64-pc-windows-msvc.zip",
+            "hash": "aa752a2ec0f9c71495b7f8a2aaf26c0f5569597a2dcd42b9172089e2da4ca6c5"
         },
         "arm64": {
-            "url": "https://github.com/jj-vcs/jj/releases/download/v0.47.0/jj-v0.47.0-aarch64-pc-windows-msvc.zip",
-            "hash": "b87a013ed66bf1d88437558e8f4e8584f2958e020b3aa7918758b5c77e5b6ed2"
+            "url": "https://github.com/jj-vcs/jj/releases/download/v0.48.0/jj-v0.48.0-aarch64-pc-windows-msvc.zip",
+            "hash": "acfdedc29abb097c974c23e4cc964bf8d9a0467afdc2ffbe1bed88038c6a9bc4"
         }
     },
     "extract_to": "app",

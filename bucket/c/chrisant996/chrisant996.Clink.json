@@ -1,5 +1,5 @@
 {
-    "version": "1.9.35",
+    "version": "1.9.37",
     "description": "Bash 在 cmd.exe 中强大的命令行编辑功能 | Powerful Bash-style command line editing for cmd.exe",
     "homepage": "https://chrisant996.github.io/clink",
     "license": {
@@ -15,8 +15,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chrisant996/clink/releases/download/v1.9.35/clink.1.9.35.fa48d0.zip",
-            "hash": "5ae6862a703d43ff9250716277fd0811b7b6c344771d17911723e7078d9509f8"
+            "url": "https://github.com/chrisant996/clink/releases/download/v1.9.37/clink.1.9.37.7ac257.zip",
+            "hash": "89cb2deccad968e5569eb039baca51a27add52d90e71a37d4f60de19265380d5"
         }
     },
     "extract_to": "app",

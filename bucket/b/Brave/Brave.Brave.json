@@ -1,5 +1,5 @@
 {
-    "version": "1.98.63",
+    "version": "1.100.62",
     "description": "带有广告拦截器的安全、快速且私密的网络浏览器 | Secure, Fast & Private Web Browser with Adblocker",
     "homepage": "https://brave.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.98.63/brave-v1.98.63-win32-x64.zip",
-            "hash": "403f330d018f86fddbcedb95ea1f8b9b5e9a6198d93d306a4d4cee776f49396a"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/brave-v1.100.62-win32-x64.zip",
+            "hash": "5d7502e7497f2daeff4d33acd935ed9bd51aaca183acf95a2e185fde37191114"
         },
         "arm64": {
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.98.63/brave-v1.98.63-win32-arm64.zip",
-            "hash": "95f67da2b4e61ede4cdc01d54a7e24c57354d75ce6d4fc07a8f218df30bb538f"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/brave-v1.100.62-win32-arm64.zip",
+            "hash": "0cf6671e585fee7acb193fee1f2101888f5562c6445cad9842f616335cde3a9e"
         }
     },
     "extract_to": "app",

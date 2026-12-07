@@ -1,5 +1,5 @@
 {
-    "version": "2.65.0",
+    "version": "2.69.1",
     "description": "适用于桌面端、带有聊天共享工具和游戏的去中心化私人即时通讯软件 | Decentralized private messenger with chat-shared tools and games for Desktop",
     "homepage": "https://github.com/deltachat/deltachat-desktop",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/deltachat/deltachat-desktop/releases/download/v2.65.0/DeltaChat-2.65.0-Setup.x64.exe",
-            "hash": "272b0b7dc83a982707de3a0bdd0b9200d2fbfb312e0341243a4e7014049cd727"
+            "url": "https://github.com/deltachat/deltachat-desktop/releases/download/v2.69.1/DeltaChat-2.69.1-Setup.x64.exe",
+            "hash": "a3b55271bcaa848f8bd62c1768a535cd69d08ce06b55394731091ab98d4e1eb5"
         }
     },
     "shortcuts": [

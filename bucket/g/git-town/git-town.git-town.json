@@ -1,5 +1,5 @@
 {
-    "version": "24.1.0",
+    "version": "24.2.0",
     "description": "一款 Git 插件，可新增 Git 命令，让协作软件开发更高效、更安全 | Git plugin that adds Git commands that make collaborative software development more efficient and safe",
     "homepage": "https://www.git-town.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/git-town/git-town/releases/download/v24.1.0/git-town_windows_intel_64.zip",
-            "hash": "26016bc019d0d02839824cf2ea9530e4da171c10656def2bee3381429d024fff"
+            "url": "https://github.com/git-town/git-town/releases/download/v24.2.0/git-town_windows_intel_64.zip",
+            "hash": "583ea41342fb109a9d4a860b74f0a48e40e1dff5feb1ada722b6453a48338bd9"
         },
         "arm64": {
-            "url": "https://github.com/git-town/git-town/releases/download/v24.1.0/git-town_windows_arm_64.zip",
-            "hash": "731e6e441f6267378afe0ffabd88e6341197a358d79958c833873a35e88920e1"
+            "url": "https://github.com/git-town/git-town/releases/download/v24.2.0/git-town_windows_arm_64.zip",
+            "hash": "316360f3a3c84ae2aab9704481b15d321b5356ab86ed06a99c5312bc4a46a7ea"
         }
     },
     "extract_to": "app",

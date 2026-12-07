@@ -1,5 +1,5 @@
 {
-    "version": "0.56.0",
+    "version": "0.73.0",
     "description": "一个快速的、键盘驱动的 Git 终端 UI，用 Zig 编写 | A fast, keyboard driven terminal UI for Git, written in Zig",
     "homepage": "https://github.com/simoarpe/ziggity",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/simoarpe/ziggity/releases/download/v0.56.0/ziggity-v0.56.0-x86_64-windows-gnu.zip",
-            "hash": "81fd5678efa5f5709d1fcd8b169013eb56eeb44d47cdc89bbd3d9d71163a557a"
+            "url": "https://github.com/simoarpe/ziggity/releases/download/v0.73.0/ziggity-v0.73.0-x86_64-windows-gnu.zip",
+            "hash": "d29bc29838efc47154ed41e1eb42b984df018990c5e5b5b60e866cf6c7cc313f"
         }
     },
     "extract_to": "app",

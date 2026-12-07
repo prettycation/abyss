@@ -1,5 +1,5 @@
 {
-    "version": "2026-11-02",
+    "version": "2026-12-07",
     "description": "一个为编写 Rust 程序提供 IDE 功能的语言服务器 | A language server that provides IDE functionality for writing Rust programs",
     "homepage": "https://rust-analyzer.github.io",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-02/rust-analyzer-x86_64-pc-windows-msvc.zip",
-            "hash": "5450a3735c601f047dc9ca46a01add55c4ac7ef450ae5e710d249a26d65f5632"
+            "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-07/rust-analyzer-x86_64-pc-windows-msvc.zip",
+            "hash": "d64c934956b50792f121edc8286c1995c8d54ab127de6c061b6e5ded99a18fe5"
         },
         "arm64": {
-            "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-02/rust-analyzer-aarch64-pc-windows-msvc.zip",
-            "hash": "e726401feb041e0952e3ba745e7a7cac5ea4e8bfa9ad2e078998ba835a524ac7"
+            "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-07/rust-analyzer-aarch64-pc-windows-msvc.zip",
+            "hash": "ed287da3d07b72e8ae608b7f9998e2628ff3ac0beadbc8cc6aa6184ee9129f11"
         }
     },
     "extract_to": "app",

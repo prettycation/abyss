@@ -1,5 +1,5 @@
 {
-    "version": "1.19.7",
+    "version": "1.20.3",
     "description": "一款使用 Mihomo(Clash Meta) 内核、基于 FlClash 早期版本进行重构的多平台网络调试及分流客户端 | A multi-platform network debugging and traffic splitting client based on an early version of FlClash, refactored and powered by the Mihomo (Clash Meta) core",
     "homepage": "https://github.com/appshubcc/Bettbox",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.19.7/Bettbox-1.19.7-windows-amd64-setup.exe",
-            "hash": "77f0dda7678fb9ac70645309342646ef199cf4eb6f1811c3a46fb92049335220"
+            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.3/Bettbox-1.20.3-windows-amd64-setup.exe",
+            "hash": "ec4598ec6584397274067cd80966d1cd0c076cc7a85d5d512bb353b628523e2c"
         },
         "arm64": {
-            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.19.7/Bettbox-1.19.7-windows-arm64-setup.exe",
-            "hash": "98890656f0da55c20437f5219dad4b547cf87b0fdfbc3de56650e691648ca982"
+            "url": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.3/Bettbox-1.20.3-windows-arm64-setup.exe",
+            "hash": "ca88a1ad2d314dd8f4fa211c674aaef4ec945e514f1c4e4faddff98a7ed820d6"
         }
     },
     "shortcuts": [

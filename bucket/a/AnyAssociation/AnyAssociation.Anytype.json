@@ -1,5 +1,5 @@
 {
-    "version": "0.57.7",
+    "version": "0.57.13-beta",
     "description": "本地优先、端到端加密的软件，用于创建和存储任务、笔记、想法、文档、工作流等 | Local-first, E2E encrypted software for creating and storing tasks, notes, ideas, documents, workflows, and more",
     "homepage": "https://anytype.io",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anyproto/anytype-ts/releases/download/v0.57.7/Anytype.Setup.0.57.7.exe",
-            "hash": "eb77ad0e98fc46f50d5d121c6e49b5ab0f65da10134e93e973f89dbd7e972d6c"
+            "url": "https://github.com/anyproto/anytype-ts/releases/download/v0.57.13-beta/Anytype.Setup.0.57.13-beta.exe",
+            "hash": "872854d9ff0d502e77de9476bb8454d4c0b0ed2e4e57a762f5c2d4eb41320831"
         }
     },
     "shortcuts": [

@@ -1,5 +1,5 @@
 {
-    "version": "0.13.0",
+    "version": "0.14.0",
     "description": "一款现代化、高性能且轻量级的 WSL 实例管理控制面板 | A modern, high-performance, and lightweight WSL instance management dashboard",
     "homepage": "https://github.com/owu/wsl-dashboard",
     "license": {
@@ -7,14 +7,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/owu/wsl-dashboard/releases/download/v0.13.0/WSLDashboard.0.13.0.Portable.x64.zip",
-            "hash": "804f7f047f723031124c87765c659fabcba9784a5874e170746935984ee5d19d"
+            "url": "https://github.com/owu/wsl-dashboard/releases/download/v0.14.0/WSLDashboard.0.14.0.Portable.x64.zip",
+            "hash": "b7ae49be8dd777edaf38989aed5a62ab944662f7ac1343c88f39e3cb31a1af59"
         }
     },
     "extract_to": "app",
     "shortcuts": [
         [
-            "app\\WSLDashboard.0.13.0.Portable.x64.exe",
+            "app\\WSLDashboard.0.14.0.Portable.x64.exe",
             "WSL Dashboard"
         ]
     ],

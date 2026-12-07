@@ -1,5 +1,5 @@
 {
-    "version": "0.20.0",
+    "version": "0.21.1",
     "description": "一个还算强大的 Web 思维导图 | A relatively powerful web mind map",
     "homepage": "https://github.com/wanglin2/mind-map",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wanglin2/mind-map/releases/download/0.20.0/Setup.0.20.0.exe",
-            "hash": "0c4abf13a2ea098d514bb17004413e541959cf392d4fa1580a915edd954aa865"
+            "url": "https://github.com/wanglin2/mind-map/releases/download/0.21.1/Setup.0.21.1.exe",
+            "hash": "d86868666f6dc0b88b245a2ce5bdab46e45fb8262f31f784f8352c96200b0a0f"
         }
     },
     "shortcuts": [

@@ -1,5 +1,5 @@
 {
-    "version": "2.4.6",
+    "version": "2.4.9",
     "description": "一个跨平台的电子书阅读器 | A cross-platform ebook reader",
     "homepage": "https://koodo.960960.xyz",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/koodo-reader/koodo-reader/releases/download/v2.4.6/Koodo-Reader-2.4.6-x64-Win.zip",
-            "hash": "701e5514746c542dc51a12fba96be2bb972bcc9da2a948f6d53e66ad063f758f"
+            "url": "https://github.com/koodo-reader/koodo-reader/releases/download/v2.4.9/Koodo-Reader-2.4.9-x64-Win.zip",
+            "hash": "e1a05069764c6d70519b93012d71b8683770382671e339a36bbe680afc22c70d"
         }
     },
     "extract_to": "app",

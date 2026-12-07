@@ -1,5 +1,5 @@
 {
-    "version": "1.2.10",
+    "version": "1.2.15",
     "description": "非官方的 Telegram 桌面版 | Unofficial Telegram Desktop",
     "homepage": "https://github.com/TDesktop-x64/tdesktop",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TDesktop-x64/tdesktop/releases/download/v1.2.10/64Gram-x64.1.2.10.exe",
-            "hash": "bbdc699c4b5d513719048d91e0fc88a15b0d43a1322623e20d6102676a7dd43c"
+            "url": "https://github.com/TDesktop-x64/tdesktop/releases/download/v1.2.15/64Gram-x64.1.2.15.exe",
+            "hash": "07a807908a7554dd91e4fe5db3f5d8f84a22634a07d331f7535dc667f6833d6c"
         }
     },
     "shortcuts": [

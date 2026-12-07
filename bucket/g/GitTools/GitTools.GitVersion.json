@@ -1,5 +1,5 @@
 {
-    "version": "6.8.2",
+    "version": "7.0.1",
     "description": "一款可依据 Git 提交历史生成语义化版本号的工具 | A tool that generates a Semantic Version number based on your Git history",
     "homepage": "https://gitversion.net",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GitTools/GitVersion/releases/download/6.8.2/gitversion-win-x64-6.8.2.zip",
-            "hash": "73219908a616847bd4049680dff389fc3623d4fbe8585e92198a5572da63f796"
+            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-x64-7.0.1.zip",
+            "hash": "cd36b85f02a47a96fe3399091dfb3e042e3a31b6db1a74adacd9372735278d51"
         },
         "arm64": {
-            "url": "https://github.com/GitTools/GitVersion/releases/download/6.8.2/gitversion-win-arm64-6.8.2.zip",
-            "hash": "13d95502e3888055df077ed4383ed2e010ec659a3a0f0b3db726e9d7a8fa6724"
+            "url": "https://github.com/GitTools/GitVersion/releases/download/7.0.1/gitversion-win-arm64-7.0.1.zip",
+            "hash": "47da643e283a556c816f9f9a90bf7de8c7b348140a951ff887797214d970475f"
         }
     },
     "extract_to": "app",

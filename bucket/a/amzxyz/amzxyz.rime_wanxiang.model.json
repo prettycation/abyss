@@ -1,5 +1,5 @@
 {
-    "version": "2026.10.26.011209",
+    "version": "2026.12.06.131415",
     "description": "Rime 小狼毫配置: 万象语法模型 | Rime Weasel Configuration: Wanxiang syntax model",
     "homepage": "https://github.com/amzxyz/RIME-LMDG",
     "license": {
@@ -12,7 +12,7 @@
         "input-schemes": "abyss/amzxyz.rime_wanxiang.base"
     },
     "url": "https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram",
-    "hash": "e34500ab44626dc039a0641792ecba98ab63307646eb3d29186be56608ffe094",
+    "hash": "9f521bdb673cd6b75d48c720955b4fdccc0dcdf746bde605b810026e54448a2f",
     "admin": true,
     "pre_install": [
         "if (!$bucket) { $bucket = 'abyss' }",

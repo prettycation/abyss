@@ -1,5 +1,5 @@
 {
-    "version": "2.1.1",
+    "version": "2.3.0",
     "description": "一款基于 todo.txt 语法的开源待办事项管理器 | An open-source todo manager based on the todo.txt syntax",
     "homepage": "https://github.com/ransome1/sleek",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ransome1/sleek/releases/download/v2.1.1/sleek-2.1.1-win-x64-Setup.exe",
-            "hash": "eef53426bc511f9611165b4f397351225a39ae041ee29ea41c438972bc980cde"
+            "url": "https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-win-x64-Setup.exe",
+            "hash": "1d68c928d9c45e00400bfa4fa1bd7420a347b50ef29897df2b98e51d5269023c"
         },
         "arm64": {
-            "url": "https://github.com/ransome1/sleek/releases/download/v2.1.1/sleek-2.1.1-win-arm64-Setup.exe",
-            "hash": "04f9c71220953aca43acf451be5d0a2254d8fdebcdc37874214c84b12a90a012"
+            "url": "https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-win-arm64-Setup.exe",
+            "hash": "051e7d373be53e6253511901c601456b42dee6f7886524cbd908182a0db35e59"
         }
     },
     "shortcuts": [

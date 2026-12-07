@@ -1,5 +1,5 @@
 {
-    "version": "1.2.2",
+    "version": "1.2.4",
     "description": "一个 PowerToys Run 插件，用于管理你的生产力会话 | A PowerToys Run plugin for managing your productivity sessions",
     "homepage": "https://github.com/ruslanlap/PowerToysRun-Pomodoro",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v1.2.2/Pomodoro-x64.zip",
-            "hash": "760ee514638ff6533df0c632916d4c4f8310698b0e66375e2e7bbf46f92024a6"
+            "url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v1.2.4/Pomodoro-x64.zip",
+            "hash": "61b685463fdbd5bee19923eebf701de646b25c94fcdfb07281d53d2fcc7079cc"
         },
         "arm64": {
-            "url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v1.2.2/Pomodoro-ARM64.zip",
-            "hash": "a7e12bb08194f57289dbe29c07eff9767e2b498b4edcc69f1a106693b1ef2563"
+            "url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v1.2.4/Pomodoro-ARM64.zip",
+            "hash": "03a5071363290bdf60ec69d9e3b1de417e1f797f506df7f80c685dd1ef36abbe"
         }
     },
     "pre_install": [

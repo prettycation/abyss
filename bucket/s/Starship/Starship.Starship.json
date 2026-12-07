@@ -1,5 +1,5 @@
 {
-    "version": "1.27.0",
+    "version": "1.28.0",
     "description": "适用于任何 shell 的极简、极快且可无限定制的提示符 | The minimal, blazing-fast, and infinitely customizable prompt for any shell",
     "homepage": "https://starship.rs",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-pc-windows-msvc.zip",
-            "hash": "7764f861805376af2812dd78c84fadc16b714cf3f346baed9b597bfda8484403"
+            "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-pc-windows-msvc.zip",
+            "hash": "072c2829e53d009b32bfa11a176900c2e7ee8348245bcc5b48e4f283519be227"
         },
         "arm64": {
-            "url": "https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-pc-windows-msvc.zip",
-            "hash": "1822b6cf1af28071b056976d3f445359d61df324918ffe76c6d0f851eef9366f"
+            "url": "https://github.com/starship/starship/releases/download/v1.28.0/starship-aarch64-pc-windows-msvc.zip",
+            "hash": "79d95a4bc7158974e014000c5eaf9e8ec8b0d8747f412e75490c563d8bc5eb27"
         }
     },
     "extract_to": "app",

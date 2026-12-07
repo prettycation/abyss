@@ -1,5 +1,5 @@
 {
-    "version": "1.52.0",
+    "version": "1.53.0",
     "description": "源代码拼写检查器 | Source code spell checker",
     "homepage": "https://github.com/crate-ci/typos",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/crate-ci/typos/releases/download/v1.52.0/typos-v1.52.0-x86_64-pc-windows-msvc.zip",
-            "hash": "7da6eb1932ad86921420a7198dbc9e62a10bcd995144704dc19b81d3fb802182"
+            "url": "https://github.com/crate-ci/typos/releases/download/v1.53.0/typos-v1.53.0-x86_64-pc-windows-msvc.zip",
+            "hash": "275d91f4f695cd26a1f296154e4073ff1efbbe7ebbdd6d041ed5cd5dd96ebf1b"
         }
     },
     "extract_to": "app",
