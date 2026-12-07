@@ -698,7 +698,7 @@
     },
     {
       "id": "amzxyz.rime_wanxiang.model",
-      "homepage": "https://github.com/amzxyz/RIME-LMDG",
+      "homepage": "https://github.com/amzxyz/rime-wanxiang-data",
       "description": "Rime 小狼毫配置: 万象语法模型 | Rime Weasel Configuration: Wanxiang syntax model",
       "status": "active",
       "tags": [
@@ -707,7 +707,7 @@
     },
     {
       "id": "amzxyz.rime_wanxiang.model.mini",
-      "homepage": "https://github.com/amzxyz/RIME-LMDG",
+      "homepage": "https://github.com/amzxyz/rime-wanxiang-data",
       "description": "Rime 小狼毫配置: 万象语法模型 | Rime Weasel Configuration: Wanxiang syntax model",
       "status": "deprecated",
       "tags": [
