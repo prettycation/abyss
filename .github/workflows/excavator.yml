@@ -54,7 +54,7 @@ jobs:
               Install-Module $module -Repository PSGallery -Scope CurrentUser -Force
             }
           }
-      - name: Run native Abyss checkver and publish manifest updates
+      - name: Run original Abyss auto-pr
         shell: pwsh
         run: |
           $env:SCOOP_HOME = (Resolve-Path '.ci/scoop').Path
@@ -69,9 +69,24 @@ jobs:
           @{ root_path = $env:SCOOP; global_path = $env:SCOOP_GLOBAL; last_update = (Get-Date).ToString('o'); aria2_enabled = $false } |
             ConvertTo-Json | Set-Content "$env:XDG_CONFIG_HOME\scoop\config.json" -Encoding utf8
           $env:Path = "$env:SCOOP\shims;$env:Path"
-          # Invoke the bucket's extended checkver, not the stock core's checkver.
-          # Individual unavailable upstream releases must not block unrelated apps.
-          pwsh -NoProfile -File ./bin/checkver.ps1 -App $env:APP -Update -SkipUpdated -MaxConcurrency 24
-          if ($LASTEXITCODE -ne 0) { throw 'Native checkver failed.' }
-          ./script/sort-json.ps1
-          ./script/push-change.ps1 -branch $env:DEFAULT_BRANCH -path bucket -message 'chore: update application manifests'
+          # Use the recovered original auto-pr implementation for commits and
+          # pushes. Only redirect its version checks to the native Abyss checker.
+          $autoPrPath = Join-Path $env:SCOOP_HOME 'bin\auto-pr.ps1'
+          $autoPr = Get-Content -LiteralPath $autoPrPath -Raw
+          $from = '. "$PSScriptRoot\checkver.ps1"'
+          $to = '& "$env:GITHUB_WORKSPACE\bin\checkver.ps1" -MaxConcurrency 24'
+          if ([regex]::Matches($autoPr, [regex]::Escape($from)).Count -ne 2) {
+            throw 'Recovered auto-pr checkver calls changed; review the adapter.'
+          }
+          [IO.File]::WriteAllText($autoPrPath, $autoPr.Replace($from, $to), [Text.UTF8Encoding]::new($false))
+          git config --local user.name 'github-actions[bot]'
+          if ($LASTEXITCODE -ne 0) { throw 'Unable to configure Git author.' }
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ($LASTEXITCODE -ne 0) { throw 'Unable to configure Git author email.' }
+
+          # Preserve the original action's tolerance of individual checkver errors.
+          $ErrorActionPreference = 'Continue'
+          & $autoPrPath -Dir (Join-Path $env:GITHUB_WORKSPACE 'bucket') -Upstream "$env:GITHUB_REPOSITORY`:$env:DEFAULT_BRANCH" -OriginBranch $env:DEFAULT_BRANCH -App $env:APP -Push -SkipUpdated
+          if ($LASTEXITCODE -ne 0) { throw 'Original auto-pr failed.' }
+          git diff --quiet HEAD -- bucket/
+          if ($LASTEXITCODE -ne 0) { throw 'Uncommitted manifest changes remain after auto-pr.' }
