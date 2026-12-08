@@ -1,5 +1,5 @@
 {
-    "version": "18.2.3",
+    "version": "18.2.4",
     "description": "Rime 小狼毫配置: 万象拼音输入方案 (墨奇) | Rime Weasel Configuration: Wanxiang-Pinyin (moqi)",
     "homepage": "https://amzxyz.github.io/rime-wanxiang",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.3/rime-wanxiang-moqi-fuzhu.zip",
-    "hash": "efa6686a4473588468a3bd84dcbc63e04b9612ca891b66aa14a6f9813bb1842c",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.4/rime-wanxiang-moqi-fuzhu.zip",
+    "hash": "e9f77bb157ca764d0c72ab602c78a18eda3f9da466e2eed5b4e0ff40d9d7f7dc",
     "conflicts": [
         "amzxyz.rime_wanxiang",
         "amzxyz.rime_wanxiang.base",
