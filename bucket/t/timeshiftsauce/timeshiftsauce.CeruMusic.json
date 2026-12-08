@@ -1,5 +1,5 @@
 {
-    "version": "2.7.0",
+    "version": "2.8.0",
     "description": "澜音，一个跨平台的音乐播放器应用，提供插件运行框架与播放功能 | A cross-platform music player application that provides a plug-in running framework and playback functions",
     "homepage": "https://ceru.docs.shiqianjiang.cn",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/timeshiftsauce/CeruMusic/releases/download/v2.7.0/ceru-music-2.7.0-win-x64-setup.exe",
-            "hash": "71a4fb2737061815a6cafe3c20256d3084a288d477b04a8f823497b2c81430ee"
+            "url": "https://github.com/timeshiftsauce/CeruMusic/releases/download/v2.8.0/ceru-music-2.8.0-win-x64-setup.exe",
+            "hash": "f18004fe836cdd149416daef997a7d22cc2d0eb06d0a9f92332a84232769cf92"
         }
     },
     "shortcuts": [
