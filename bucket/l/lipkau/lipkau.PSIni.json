@@ -1,12 +1,12 @@
 {
-    "version": "4.0.1",
+    "version": "4.1.0",
     "description": "一个 PowerShell 模块，用于解析和写入 ini 文件 | A PowerShell module for parsing and writing ini file",
     "homepage": "https://github.com/lipkau/PSIni",
     "license": {
         "identifier": "MIT"
     },
-    "url": "https://cdn.powershellgallery.com/packages/psini.4.0.1.nupkg",
-    "hash": "4d5eb316b7200b0e035cac74d29977b7904a9f7604e8838e1c90a10df84454c1",
+    "url": "https://cdn.powershellgallery.com/packages/psini.4.1.0.nupkg",
+    "hash": "b5c895c138c1c928a10edc83ece8e6213d8a830b71f8f130af2138992127c333",
     "psmodule": {
         "name": "PSIni"
     },

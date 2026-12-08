@@ -1,5 +1,5 @@
 {
-    "version": "19.4.8",
+    "version": "19.4.9",
     "description": "内置集成开发环境的代码智能代理 | A coding agent with the IDE wired in",
     "homepage": "https://omp.sh",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-windows-x64.exe#/omp.exe",
-            "hash": "fee4d51814abe5202e044805afa394a76aa06d031936a75c0fe07973e10778a7"
+            "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-windows-x64.exe#/omp.exe",
+            "hash": "5651e9da8ddccff38579781dc08b9bcd9f8b5a9245698b3a53fd7966b4cffe2a"
         }
     },
     "extract_to": "app",

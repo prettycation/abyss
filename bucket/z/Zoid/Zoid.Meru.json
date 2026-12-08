@@ -1,5 +1,5 @@
 {
-    "version": "3.65.0",
+    "version": "3.65.1",
     "description": "一个开源桌面应用程序，它将您的 Gmail 使用体验从浏览器带到桌面 | An open-source desktop application that brings your Gmail experience out of the browser and onto your desktop",
     "homepage": "https://meru.so",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zoidsh/meru/releases/download/v3.65.0/Meru-Setup-3.65.0.exe",
-            "hash": "00d0750ac264a58f88c51e68f6286ad7d0688f5a7b09b2e18ead2ab084ea167f"
+            "url": "https://github.com/zoidsh/meru/releases/download/v3.65.1/Meru-Setup-3.65.1.exe",
+            "hash": "8ac82e19d2c423e989cdddd780e92aa1b45f6a9f7c2e9dc8e3662805a7c09993"
         },
         "arm64": {
-            "url": "https://github.com/zoidsh/meru/releases/download/v3.65.0/Meru-Setup-3.65.0.exe",
-            "hash": "00d0750ac264a58f88c51e68f6286ad7d0688f5a7b09b2e18ead2ab084ea167f"
+            "url": "https://github.com/zoidsh/meru/releases/download/v3.65.1/Meru-Setup-3.65.1.exe",
+            "hash": "8ac82e19d2c423e989cdddd780e92aa1b45f6a9f7c2e9dc8e3662805a7c09993"
         }
     },
     "shortcuts": [
