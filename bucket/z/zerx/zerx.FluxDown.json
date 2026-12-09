@@ -1,5 +1,5 @@
 {
-    "version": "0.6.10",
+    "version": "0.6.11",
     "description": "一款基于 Rust 开发的下载管理器，支持 HTTP、FTP、BitTorrent 以及 HLS/DASH 流媒体协议 | A Rust-powered download manager with HTTP, FTP, BitTorrent and HLS/DASH streaming support",
     "homepage": "https://fluxdown.zerx.dev",
     "license": {
@@ -15,12 +15,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-windows-x64-setup.exe",
-            "hash": "89c6295303d6813639df826143c9e98887b0c74d4d585d33a8532a3204934900"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.11/FluxDown-0.6.11-windows-x64-setup.exe",
+            "hash": "e73ea644ce9a52572a081dfa504823b1cf5f76f12d866f67e64c43a45beb2fd9"
         },
         "arm64": {
-            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-windows-arm64-setup.exe",
-            "hash": "cbc2294e050c3bad61592c9af1e3e87f0a166d3ab9e5be8c6c34f90c0c1e043c"
+            "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.11/FluxDown-0.6.11-windows-arm64-setup.exe",
+            "hash": "7f72f42fc1209bea507d98cd776205c7526ad7eeacad9d13de94ddada59f535e"
         }
     },
     "shortcuts": [
