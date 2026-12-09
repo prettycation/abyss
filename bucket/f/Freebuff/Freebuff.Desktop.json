@@ -1,5 +1,5 @@
 {
-    "version": "0.0.210",
+    "version": "0.0.211",
     "description": "桌面端免费代码智能体 | The free coding agent on your desktop",
     "homepage": "https://freebuff.com/desktop",
     "license": {
@@ -8,7 +8,7 @@
     "architecture": {
         "64bit": {
             "url": "https://freebuff.com/api/desktop/download/windows#/dl.exe",
-            "hash": "9c12805f85829eaaa1fbf5fe818dc471f8a0c5912629da2f2d3076931f0dd57d"
+            "hash": "609bf70cca792730de60d2567c2da49b73e048ff4445eb7c7952c1b46498c687"
         }
     },
     "shortcuts": [
