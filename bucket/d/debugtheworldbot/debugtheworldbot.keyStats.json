@@ -1,5 +1,5 @@
 {
-    "version": "1.57",
+    "version": "1.58",
     "description": "Windows 键盘和鼠标统计工具 - 跟踪你的打字和点击统计数据 | Keyboard & Mouse Stats for Windows - track your typing and clicking statistics",
     "homepage": "https://keystats.vercel.app",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.57/KeyStats-Windows-1.57.zip",
-            "hash": "e026cd0f57c066ca12f9270a3e3cae9a08e0ab0de17ef0e0d95fb06278fe7134"
+            "url": "https://github.com/debugtheworldbot/keyStats/releases/download/v1.58/KeyStats-Windows-1.58.zip",
+            "hash": "89dfd96ccbc40623e04073ba17022e51262a332438138ae63e74f156f680d873"
         }
     },
     "extract_to": "app",
