@@ -1,5 +1,5 @@
 {
-    "version": "12.21.4",
+    "version": "12.21.5",
     "description": "Floorp 基于 Firefox 构建，是一款具备卓越隐私保护功能和高度灵活性的新型浏览器 | Floorp is built on Firefox, and is a new browser with excellent privacy & flexibility",
     "homepage": "https://floorp.app",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-windows-x86_64.installer.exe",
-            "hash": "3916228407026eae23afa9afc4637c5e38d025b6fac921f011634151df4e67af"
+            "url": "https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.5/floorp-windows-x86_64.installer.exe",
+            "hash": "098a4c75f2e834d3cb8bc991f32cc01b0f8ea6bf89d8c99ceee63536133650f7"
         }
     },
     "location": "$env:ProgramFiles\\Ablaze Floorp",
