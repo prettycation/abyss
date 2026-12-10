@@ -1,5 +1,5 @@
 {
-    "version": "1.11.0",
+    "version": "1.12.0",
     "description": "轻量级的开源项目管理工具 | Lightweight task management tool",
     "homepage": "https://www.dootask.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kuaifan/dootask/releases/download/v1.11.0/DooTask-v1.11.0-win-x64.exe",
-            "hash": "bc623639e9f33db79cfb4c5eaec01a1d17385ee9a4a8c56255d0e6e5366a1589"
+            "url": "https://github.com/kuaifan/dootask/releases/download/v1.12.0/DooTask-v1.12.0-win-x64.exe",
+            "hash": "23aac38b988db844e13b77688eb1d686a32ab2a345938e45c899a31915977d52"
         },
         "arm64": {
-            "url": "https://github.com/kuaifan/dootask/releases/download/v1.11.0/DooTask-v1.11.0-win-arm64.exe",
-            "hash": "e121a8dbe62781058c911a81ddfeb15da91b3b5125511c32cbca0e1fd71c02e4"
+            "url": "https://github.com/kuaifan/dootask/releases/download/v1.12.0/DooTask-v1.12.0-win-arm64.exe",
+            "hash": "fe004e658deea7b62e06c1a6d8ff89af79fdb0fe38a09831973646414ce53bc2"
         }
     },
     "shortcuts": [
