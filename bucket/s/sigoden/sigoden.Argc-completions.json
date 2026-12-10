@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.08.084501",
+    "version": "2026.12.09.232442",
     "description": "适用于 1000 多个命令的 bash、zsh、fish、powershell、nushell 自动补全功能 | {bash,zsh,fish,powershell,nushell}-completions for 1000+ commands",
     "homepage": "https://github.com/sigoden/argc-completions",
     "license": {
@@ -10,7 +10,7 @@
         "abyss/sigoden.Argc"
     ],
     "url": "https://github.com/sigoden/argc-completions/archive/refs/heads/main.zip",
-    "hash": "10756923cbdaa196ba605b55f51a1a6c6ad79fd3646d65bffcebfcba7cc234e0",
+    "hash": "3393b9137f513e6e7eefbb820000c27107a7dfd59940ad87a16f45a80e2b3150",
     "extract_to": "app",
     "env_set": {
         "ARGC_COMPLETIONS_ROOT": "$dir\\app\\argc-completions-main",
