@@ -1,5 +1,5 @@
 {
-    "version": "3.12.2",
+    "version": "3.13.0",
     "description": "妙幕 - 一站式开源桌面工具，视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录 | An all-in-one open-source desktop app, generate, translate, dub, and burn subtitles",
     "homepage": "https://smartsub.linxiaodong.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/buxuku/SmartSub/releases/download/v3.12.2/SmartSub_Windows_3.12.2_x64.exe",
-            "hash": "d87bd769a89a7cdf69ca9a6b560fde6153ee1f0e15f613f199d32935e12b65c3"
+            "url": "https://github.com/buxuku/SmartSub/releases/download/v3.13.0/SmartSub_Windows_3.13.0_x64.exe",
+            "hash": "535dda6310a6ad25b264858fa6d3a1b7715676ff03abbebe9eebe0f5875366e1"
         }
     },
     "shortcuts": [
