@@ -1,5 +1,5 @@
 {
-    "version": "3.8.12",
+    "version": "3.9.0",
     "description": "一款以隐私为首要原则、可自行托管且完全开源的个人知识管理软件 | A privacy-first, self-hosted, fully open source personal knowledge management software",
     "homepage": "https://b3log.org/siyuan",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-win.exe",
-            "hash": "1cc059f6543cb5ea52b84545fe01736b60408a647c8d0c440b6a1997bc5e598a"
+            "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-win.exe",
+            "hash": "99f23d0cfc768d8661e8996d21325b2d5f0962157c842661fbb376fb79c08aa0"
         },
         "arm64": {
-            "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-win-arm64.exe",
-            "hash": "0fe4181a0750bca6f012155426de3534e4ab8bb16c91c670207c57cbffaa1342"
+            "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-win-arm64.exe",
+            "hash": "6e6ad27ea80cce84ef106c793280817e25efe07290551e1f74da246568032d27"
         }
     },
     "shortcuts": [
