@@ -1,5 +1,5 @@
 {
-    "version": "8.0.3",
+    "version": "8.0.4",
     "description": "一个适用于 Windows 的 V2Ray 客户端，支持 Xray & v2fly 核心 | A V2Ray client for Windows, support Xray & v2fly core",
     "homepage": "https://github.com/2dust/v2rayN",
     "license": {
@@ -7,13 +7,13 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-windows-64-desktop.zip",
-            "hash": "fa0632e613ac27b308394b8d0a6a99c026654f7fc42a26651319ade4f82c91ec",
+            "url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64-desktop.zip",
+            "hash": "4d1069abe19a26ce47f8e7cb0378d0c37313118c7ae67e4d84deb6de06cec458",
             "extract_dir": "v2rayN-windows-64"
         },
         "arm64": {
-            "url": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-windows-arm64-desktop.zip",
-            "hash": "aca7ff707958e7954387decacd942c6f5fa3e200e73f544baae469dbda4a45b8",
+            "url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-arm64-desktop.zip",
+            "hash": "b6c236202a68a5cb09805a9f7397a2007d9c6d8b333b704c61f404d614aa22a9",
             "extract_dir": "v2rayN-windows-arm64"
         }
     },
