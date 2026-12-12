@@ -1,5 +1,5 @@
 {
-    "version": "2.3.3",
+    "version": "2.3.4",
     "description": "面向 SSH、SFTP 和 FTP 的现代桌面远程工作台 | A modern desktop remote workspace for SSH, SFTP, and FTP",
     "homepage": "https://github.com/St0ff3l/fileterm",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/St0ff3l/fileterm/releases/download/v2.3.3/FileTerm-2.3.3-windows-x64-setup.exe",
-            "hash": "0148dadbf89ccae1c4a7f5227f97a909db56ad375d4ff3e8ceb955b19fb9497d"
+            "url": "https://github.com/St0ff3l/fileterm/releases/download/v2.3.4/FileTerm-2.3.4-windows-x64-setup.exe",
+            "hash": "91c98f95aac67155f82a3229835812b862ba3ec50e0f8ad024046b0d840c1705"
         }
     },
     "shortcuts": [
