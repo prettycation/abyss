@@ -1,5 +1,5 @@
 {
-    "version": "9.3.9",
+    "version": "9.4.0",
     "description": "神经网络、深度学习和机器学习模型的可视化工具 | Visualizer for neural network, deep learning and machine learning models",
     "homepage": "https://netron.app",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-Setup-9.3.9.exe",
-            "hash": "5af48d7faf7ea102157afea03f9d482b5de43867bd71066351df019fb9f9a28c"
+            "url": "https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-Setup-9.4.0.exe",
+            "hash": "3e076422cec35840e9891a1cc75f182ff552bb7d7397afe6f59ffaf135897c24"
         }
     },
     "bin": "app\\Netron.exe",
