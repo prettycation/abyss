@@ -1,5 +1,5 @@
 {
-    "version": "3.5.0",
+    "version": "4.0.0",
     "description": "一个功能强大的命令模板和代码片段管理器，适用于你的 shell | A powerful command template and snippet manager for your shell",
     "homepage": "https://lasantosr.github.io/intelli-shell",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-x86_64-pc-windows-msvc.zip",
-            "hash": "62dfb81f7cc12002f7f248f47ef782d0274e1d24425e640d584ec87a8e60ba36"
+            "url": "https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-x86_64-pc-windows-msvc.zip",
+            "hash": "fa47876306d6cacec339fb032188a95f60782406d98e6f12e093b6fc328adfd8"
         },
         "arm64": {
-            "url": "https://github.com/lasantosr/intelli-shell/releases/download/v3.5.0/intelli-shell-aarch64-pc-windows-msvc.zip",
-            "hash": "18ac34db6f2040fd326d08ecb7c55b0204b8c743b013b7e740167069275f6a49"
+            "url": "https://github.com/lasantosr/intelli-shell/releases/download/v4.0.0/intelli-shell-aarch64-pc-windows-msvc.zip",
+            "hash": "e45bee66baf9d78f61382f25a1ee8ff1251e6cfa368b4c367e38ff6d8e8af9cf"
         }
     },
     "extract_to": "app",
