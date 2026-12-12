@@ -1,5 +1,5 @@
 {
-    "version": "2.8.2",
+    "version": "2.8.3",
     "description": "一个 SQL 数据库，您可以像 Git 存储库一样对其进行分叉、克隆、分支、合并、推送和拉取 | A SQL database that you can fork, clone, branch, merge, push and pull just like a Git repository",
     "homepage": "https://www.dolthub.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dolthub/dolt/releases/download/v2.8.2/dolt-windows-amd64.zip",
-            "hash": "ae03ec0a30769e3b6bb1a155c17b7bec01106786f08f043fbe4f80c652499390",
+            "url": "https://github.com/dolthub/dolt/releases/download/v2.8.3/dolt-windows-amd64.zip",
+            "hash": "d23ba122a30a8285a7f1300f4d5a25940b8ea322f174a80c230671427ccfb589",
             "extract_dir": "dolt-windows-amd64"
         }
     },
