@@ -1,5 +1,5 @@
 {
-    "version": "4.11.0",
+    "version": "4.11.1",
     "description": "一个 Markdown 编辑器，用于支持一站式出版服务 | A Markdown editor for supporting one-stop publication workbench",
     "homepage": "https://github.com/Zettlr/Zettlr",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-x64.exe",
-            "hash": "c2a1cdac2d8b80e188470ff7fbd9f51626cab3fa602d3b297b20110a561fb984"
+            "url": "https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-x64.exe",
+            "hash": "61d80ed4e5d8ab51c3d33cbb9abab0642a690e6952e9d5a1e59967a6ac9a4533"
         }
     },
     "shortcuts": [
