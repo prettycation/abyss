@@ -1,5 +1,5 @@
 {
-    "version": "18.2.4",
+    "version": "18.4.0",
     "description": "Rime 小狼毫配置: 万象拼音输入方案 (虎码首末) | Rime Weasel Configuration: Wanxiang-Pinyin (tiger)",
     "homepage": "https://amzxyz.github.io/rime-wanxiang",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.2.4/rime-wanxiang-tiger-fuzhu.zip",
-    "hash": "6a1a7cd48d1eb0152d910a3b430d3829dd36f34cb0859fd457009cbd7c4fcf89",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.4.0/rime-wanxiang-tiger-fuzhu.zip",
+    "hash": "ac7e863f6101698551d1b26e2ceda142d95a39672fdac62b74accc612e6b80d5",
     "conflicts": [
         "amzxyz.rime_wanxiang",
         "amzxyz.rime_wanxiang.base",
