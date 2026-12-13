@@ -1,5 +1,5 @@
 {
-    "version": "2.6.10",
+    "version": "2.6.11",
     "description": "一个适用于 JavaScript、TypeScript、JSX、JSON、CSS 和 GraphQL 的快速格式化工具，与 Prettier 有高达 97% 的兼容覆盖率，能有效节约持续化集成和开发者的时间 | A fast formatter for JavaScript, TypeScript, JSX, TSX, JSON, HTML, CSS and GraphQL that scores 97% compatibility with Prettier, saving CI and developer time",
     "homepage": "https://biomejs.dev",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.10/biome-win32-x64.exe#/biome.exe",
-            "hash": "446814a3b7984c30b6dd97691ce5be77656f1971ca682d3d8c367d0ea09a95ff"
+            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-x64.exe#/biome.exe",
+            "hash": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07"
         },
         "arm64": {
-            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.10/biome-win32-arm64.exe#/biome.exe",
-            "hash": "af20f6408bd42ed3562188fbe47f836fd318f82e371c2ec585ed3f0553dd8fb2"
+            "url": "https://github.com/biomejs/biome/releases/download/%40biomejs%2Fbiome%402.6.11/biome-win32-arm64.exe#/biome.exe",
+            "hash": "ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186"
         }
     },
     "extract_to": "app",
