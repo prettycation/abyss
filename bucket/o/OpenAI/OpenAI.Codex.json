@@ -1,5 +1,5 @@
 {
-    "version": "0.177.3",
+    "version": "0.177.4",
     "description": "一款在终端中运行的开源本地编码代理 | An open-source local coding agent that runs in your terminal",
     "homepage": "https://github.com/openai/codex",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-x86_64-pc-windows-msvc.exe.zip",
-            "hash": "b1719f2d356f3202c5c75bc28a8d1a94862b1e7169e5705b8b4891f3a8cf5aca",
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-x86_64-pc-windows-msvc.exe.zip",
+            "hash": "f981b85130babc82ad8618d4c132639e082574ce2efbe4ce4b941f44e4628f3b",
             "bin": [
                 [
                     "app\\codex-x86_64-pc-windows-msvc.exe",
@@ -17,8 +17,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-aarch64-pc-windows-msvc.exe.zip",
-            "hash": "3ac1fb130d46220467238ce5daa597f815c999e84b5be6886c419880408175f8",
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.177.4/codex-aarch64-pc-windows-msvc.exe.zip",
+            "hash": "28563750fdc2401c404f49a887afa6d35cef05d8521dd827ccc3bef3ee511670",
             "bin": [
                 [
                     "app\\codex-aarch64-pc-windows-msvc.exe",
