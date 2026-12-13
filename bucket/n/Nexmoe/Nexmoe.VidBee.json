@@ -1,5 +1,5 @@
 {
-    "version": "2.6.0",
+    "version": "2.6.1",
     "description": "适用于 YouTube、TikTok 及 1000 多个平台的免费开源视频下载器 | Free Open Source Video Downloader for YouTube, TikTok, and 1000+ Platforms",
     "homepage": "https://vidbee.org",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nexmoe/VidBee/releases/download/v2.6.0/vidbee-2.6.0-setup.exe",
-            "hash": "3c4d186fe0f32d47287c52bffca9c3d554994708779c4a191c36d29b87d1df3d"
+            "url": "https://github.com/nexmoe/VidBee/releases/download/v2.6.1/vidbee-2.6.1-setup.exe",
+            "hash": "f54c0d5b5db17bba403d28b817993b9aaad9d5464716dcc725968f7b272b11f8"
         }
     },
     "shortcuts": [
