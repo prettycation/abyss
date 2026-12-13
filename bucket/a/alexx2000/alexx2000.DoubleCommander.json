@@ -1,5 +1,5 @@
 {
-    "version": "1.2.11",
+    "version": "1.2.12",
     "description": "一款免费、跨平台的开源双栏并排式文件管理器 | Free cross platform open source file manager with two panels side by side",
     "homepage": "https://doublecmd.sourceforge.io",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.11/doublecmd-1.2.11.x86_64-win64.exe",
-            "hash": "6a352eea14c56798adcebf07c48e45e6d2f042d75d66a84f064670e5d3acef0e"
+            "url": "https://github.com/doublecmd/doublecmd/releases/download/v1.2.12/doublecmd-1.2.12.x86_64-win64.exe",
+            "hash": "6c52e78525fb2acf197dff55875d48eea2d9cc6dbad52e19ea9a01aae9d50c77"
         }
     },
     "shortcuts": [
