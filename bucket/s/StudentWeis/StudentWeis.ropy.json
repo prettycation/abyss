@@ -1,5 +1,5 @@
 {
-    "version": "0.7.4",
+    "version": "0.7.5",
     "description": "一款采用 Rust 与 GPUI 编写的跨平台轻量级剪贴板管理工具 | Cross-platform, lightweight clipboard manager written in Rust and GPUI",
     "homepage": "https://github.com/StudentWeis/ropy",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/StudentWeis/ropy/releases/download/0.7.4/ropy-x86_64-pc-windows-msvc.zip",
-            "hash": "11ca01c42885c6abebce810b0332a3e87aa1763f11b082c9fe5c1dab2e5e06e9"
+            "url": "https://github.com/StudentWeis/ropy/releases/download/0.7.5/ropy-x86_64-pc-windows-msvc.zip",
+            "hash": "70641c88424c208f558a12ad17288808b87dfd8774bc3bfabfdeacf0d45b76bc"
         }
     },
     "extract_to": "app",
