@@ -1,5 +1,5 @@
 {
-    "version": "1.4.2",
+    "version": "1.5.0",
     "description": "一个跨平台 Markdown 编辑器，但是更轻快、更智能、更纯粹 | A cross platform Markdown editor, but it is lighter, smarter, and purer",
     "homepage": "https://www.markflowy.cc",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/drl990114/MarkFlowy/releases/download/v1.4.2/MarkFlowy_v1.4.2_x64-setup.exe",
-            "hash": "ccb80f163d4300cc12d46d417146401aee93f07c6b73b3778d5bdccf075dbdae"
+            "url": "https://github.com/drl990114/MarkFlowy/releases/download/v1.5.0/MarkFlowy_v1.5.0_x64-setup.exe",
+            "hash": "f7286b726ba829170737a3716b87c8d69dd03b1efe95e8d61f98ca43544cf950"
         }
     },
     "shortcuts": [
