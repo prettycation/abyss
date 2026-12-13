@@ -1,5 +1,5 @@
 {
-    "version": "3.4.14",
+    "version": "3.4.15",
     "description": "一款完全开源且端到端加密的笔记应用，可替代 Evernote | A fully open source & end-to-end encrypted note taking alternative to Evernote",
     "homepage": "https://github.com/streetwriters/notesnook",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_x64.exe",
-            "hash": "30c91e320fec0892b594ef6c6bbe1545373639db14505fd860745f43bc382085"
+            "url": "https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_x64.exe",
+            "hash": "b0931965ccb44fe9da7f5324cc795fe9980c726c6ab3700f99e99862641f8feb"
         },
         "arm64": {
-            "url": "https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_arm64.exe",
-            "hash": "c62e460a5c1a82b65316261e0bacbb96ba831660b5f585f63cb838c2a70e8575"
+            "url": "https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_arm64.exe",
+            "hash": "52bd9001b7878d72a50468b532ed2f28c42415ab26d5148fc3dc39c3cca392a0"
         }
     },
     "shortcuts": [
