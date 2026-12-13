@@ -1,5 +1,5 @@
 {
-    "version": "26.10r6392",
+    "version": "26.12r6496",
     "description": "一个轻量级的基于 Scintilla 的文本编辑器 | Light-weight Scintilla based text editor",
     "homepage": "https://github.com/zufuliu/notepad4",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.10r6392/Notepad4_HD_i18n_x64_v26.10r6392.zip",
-            "hash": "2b3f94fdc749283795e07eac2eb72dc9971f5f4005cdb00df7fd509fa067e4c1"
+            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.12r6496/Notepad4_HD_i18n_x64_v26.12r6496.zip",
+            "hash": "663e491021cc7ae5342001b67d9b01335c94c337f27f0ebb521965898d314523"
         },
         "arm64": {
-            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.10r6392/Notepad4_HD_i18n_ARM64_v26.10r6392.zip",
-            "hash": "c9d6b87b3d6ce64c0907bda3e6a6bc4da0acca7b2adfe06161990bc06afb0bc3"
+            "url": "https://github.com/zufuliu/notepad4/releases/download/v26.12r6496/Notepad4_HD_i18n_ARM64_v26.12r6496.zip",
+            "hash": "d7193d17dd620feb3596b5420e47abd83fd30033460a1b797474b55d3d65729a"
         }
     },
     "extract_to": "app",
