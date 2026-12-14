@@ -1,5 +1,5 @@
 {
-    "version": "0.84.0",
+    "version": "0.85.1",
     "description": "用于 Git 工作树管理的命令行界面，专为并行人工智能代理工作流设计 | CLI for Git worktree management, designed for parallel AI agent workflows",
     "homepage": "https://worktrunk.dev",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-pc-windows-msvc.zip",
-            "hash": "cd4023c54c87bc06e694f2f487f29266239c5b2209a7e821196413e8ac58b2f9"
+            "url": "https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip",
+            "hash": "eca646c420de77942c64680aeb66a361ef70304530bf853ae573f7ba5a46c893"
         }
     },
     "extract_to": "app",
