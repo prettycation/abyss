@@ -1,5 +1,5 @@
 {
-    "version": "0.8.2",
+    "version": "0.8.4",
     "description": "一款带有沉浸式全屏歌词的音乐播放器 | A music player with immersive full-screen lyrics",
     "homepage": "https://github.com/chthollyphile/folia-major",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chthollyphile/folia-major/releases/download/v0.8.2/Folia-Setup-0.8.2.exe",
-            "hash": "867a73efcc913de90c5c7712684cfd2d05da9d6a8c265b855935d928f928f0dc"
+            "url": "https://github.com/chthollyphile/folia-major/releases/download/v0.8.4/Folia-Setup-0.8.4.exe",
+            "hash": "7246d370add35219510ac1dd9dc79e9e532d486f9e8cee0762c6cb0e321b5d22"
         }
     },
     "shortcuts": [
