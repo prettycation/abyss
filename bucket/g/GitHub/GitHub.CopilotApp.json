@@ -1,5 +1,5 @@
 {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "description": "一款面向智能体驱动开发的桌面应用，将并行工作流、GitHub 集成以及拉取请求全生命周期管理整合至同一平台 | A desktop application for agent-driven development that brings parallel workstreams, GitHub integration, and PR lifecycle management into one place",
     "homepage": "https://github.com/github/app",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-x64-setup.exe",
-            "hash": "324026566410fab605110ac72d7f8314f5be0f775b07dd977dc92100541c88a6"
+            "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-windows-x64-setup.exe",
+            "hash": "37bae655ac8afd4e6511383c831b00d98aeca463dde41cca323810a1ac8c70e8"
         },
         "arm64": {
-            "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-windows-arm64-setup.exe",
-            "hash": "25b75386c340245fd7c9ea94f7160b8fb12c50273762f86adb5a293970b3c605"
+            "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-windows-arm64-setup.exe",
+            "hash": "a18a08a224f2f86a8577c18dc12d9993447786f25c0582862bc3ccffdc3e9a79"
         }
     },
     "shortcuts": [
