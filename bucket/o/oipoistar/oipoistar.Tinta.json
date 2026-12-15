@@ -1,5 +1,5 @@
 {
-    "version": "4.2.1",
+    "version": "4.2.2",
     "description": "适用于 Windows 的轻量快速 Markdown 与 Mermaid 查看器 | Fast, lightweight markdown and Mermaid viewer for Windows",
     "homepage": "https://tinta.cc",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oipoistar/tinta/releases/download/v4.2.1/tinta.exe",
-            "hash": "16aa3f24fc4f592213886167e918469d510a600992e956ee4f0aa7a56de50d09"
+            "url": "https://github.com/oipoistar/tinta/releases/download/v4.2.2/tinta.exe",
+            "hash": "7a539d359691abe68d9d70da3876415d6cc894e2d663be7a03deb4754ccb6789"
         }
     },
     "extract_to": "app",
