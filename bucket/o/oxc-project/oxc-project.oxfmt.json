@@ -1,5 +1,5 @@
 {
-    "version": "0.82.0",
+    "version": "0.83.0",
     "description": "一个与 Prettier 兼容的代码格式化工具 | A Prettier-compatible code formatter",
     "homepage": "https://oxc.rs/docs/guide/usage/formatter.html",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.82.0/oxfmt-x86_64-pc-windows-msvc.zip",
-            "hash": "526ed71867d29e5cc6548872a19576fa7d37b65e2c181628a923ad36d75a4b62",
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-x86_64-pc-windows-msvc.zip",
+            "hash": "715a0593a448c68d691120bf3f644d0aa12ba27985e4816730e53bf48714a3fd",
             "bin": [
                 [
                     "app\\oxfmt-x86_64-pc-windows-msvc.exe",
@@ -17,8 +17,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.82.0/oxfmt-aarch64-pc-windows-msvc.zip",
-            "hash": "42ab816284cd3a748c96eb11d2d786f64dd6ee2ebcf4a598e165a84d78f50870",
+            "url": "https://github.com/oxc-project/oxc/releases/download/oxfmt_v0.83.0/oxfmt-aarch64-pc-windows-msvc.zip",
+            "hash": "1c9d17908ecd85095fcfb20a2b7228238c1ac9531cf87394909a99d3cdfb3616",
             "bin": [
                 [
                     "app\\oxfmt-aarch64-pc-windows-msvc.exe",
