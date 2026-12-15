@@ -1,5 +1,5 @@
 {
-    "version": "3.7.0",
+    "version": "3.7.1",
     "description": "一款基于 PicGo 的图片上传与管理工具 | An image upload and manage tool, base on PicGo",
     "homepage": "https://piclist.cn",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-Setup-3.7.0-x64.exe",
-            "hash": "f15d3450fd450fd1f505d01554a56781d5c06b331a7648129a38fc169130a73a"
+            "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.1/PicList-Setup-3.7.1-x64.exe",
+            "hash": "d21a227db76bd29f20baeda020af599fe464540334872072acd1e391c4eb879c"
         }
     },
     "shortcuts": [
