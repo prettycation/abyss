@@ -1,5 +1,5 @@
 {
-    "version": "18.4.0",
+    "version": "18.4.1",
     "description": "Rime 小狼毫配置: 万象拼音输入方案 (小鹤) | Rime Weasel Configuration: Wanxiang-Pinyin (flypy)",
     "homepage": "https://amzxyz.github.io/rime-wanxiang",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.4.0/rime-wanxiang-flypy-fuzhu.zip",
-    "hash": "654afaacf00a97d6802445639d2a2fae32f5a26bcfbdc59597456c1771ea786a",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.4.1/rime-wanxiang-flypy-fuzhu.zip",
+    "hash": "2b6ebc50eb1e5a35b81ff861c0daf2a1e5951161daed0515a160f3a262844206",
     "conflicts": [
         "amzxyz.rime_wanxiang",
         "amzxyz.rime_wanxiang.base",
