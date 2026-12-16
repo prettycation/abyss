@@ -1,5 +1,5 @@
 {
-    "version": "0.8.140",
+    "version": "0.8.141",
     "description": "一款免费的开源应用程序，可模拟初代微软 Xbox 游戏机，让人们能够在 Windows、macOS 和 Linux 系统上玩初代 Xbox 游戏 | A free and open-source application that emulates the original Microsoft Xbox game console, enabling people to play their original Xbox games on Windows, macOS, and Linux systems",
     "homepage": "https://xemu.app",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-win-x86_64-release.zip",
-            "hash": "16032d96f752ef9c7b7872b5341800914497f0695ec47640fe0c1a404fb2c896"
+            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.141/xemu-win-x86_64-release.zip",
+            "hash": "41e17e305b5b3e80d3a6d4336000077b362a2e38689684fd682a87090682a1c5"
         },
         "arm64": {
-            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.140/xemu-win-aarch64-release.zip",
-            "hash": "1223b8d75c3357730b5c59e4e338e6f7be627a64577d812c5df2edc0ced90af3"
+            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.141/xemu-win-aarch64-release.zip",
+            "hash": "68aa9332e0fa5e293eccfab45cdf2de3a488751b85b44ca3611b5ed3870317fd"
         }
     },
     "extract_to": "app",
