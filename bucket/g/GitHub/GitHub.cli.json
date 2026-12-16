@@ -1,5 +1,5 @@
 {
-    "version": "2.107.0",
+    "version": "2.108.0",
     "description": "gh - GitHub 的官方命令行工具 | gh - GitHub's official command line tool",
     "homepage": "https://cli.github.com",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_amd64.zip",
-            "hash": "c3614688f33174151507c695fecdcf6cb66455106a6c6bcd765d6b1ef71c2135"
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip",
+            "hash": "fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
         },
         "arm64": {
-            "url": "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_windows_arm64.zip",
-            "hash": "1c5eb26bb083ac483871170dfeefb535803b69a327bbebee9b0baa0ca83b3a20"
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_arm64.zip",
+            "hash": "b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e"
         }
     },
     "extract_to": "app",
