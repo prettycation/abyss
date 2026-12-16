@@ -1,5 +1,5 @@
 {
-    "version": "18.4.0",
+    "version": "18.4.1",
     "description": "Rime 小狼毫配置: 万象拼音输入方案 (首右+) | Rime Weasel Configuration: Wanxiang-Pinyin (shouyouplus)",
     "homepage": "https://amzxyz.github.io/rime-wanxiang",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.4.0/rime-wanxiang-shyplus-fuzhu.zip",
-    "hash": "d625b3369aefd2dc068bc57ba0b42bbd155788924f722c316d77444ed01cca66",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.4.1/rime-wanxiang-shyplus-fuzhu.zip",
+    "hash": "e2740c57d7bac4d1e3810acfb02d63791b89f24614f97cb6f592163093fba27e",
     "conflicts": [
         "amzxyz.rime_wanxiang",
         "amzxyz.rime_wanxiang.base",
