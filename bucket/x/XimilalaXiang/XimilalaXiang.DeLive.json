@@ -1,5 +1,5 @@
 {
-    "version": "2.2.4",
+    "version": "2.3.1",
     "description": "系统级音频捕获 & 云端与本地 ASR 一体化桌面应用 | System-Level Audio Capture & Cloud and Local ASR in One Desktop App",
     "homepage": "https://github.com/XimilalaXiang/DeLive",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/XimilalaXiang/DeLive/releases/download/v2.2.4/DeLive-2.2.4-x64.exe",
-            "hash": "5544319cd46864a99d0c62a43c42e6a2c2dbd1a90c5b7ea4dfea5d9d96c315a2"
+            "url": "https://github.com/XimilalaXiang/DeLive/releases/download/v2.3.1/DeLive-2.3.1-x64.exe",
+            "hash": "a637fc40604bae42be1a07e3ecfe7ee49eb5ddd44863f827fb05385cf4429c38"
         }
     },
     "shortcuts": [
