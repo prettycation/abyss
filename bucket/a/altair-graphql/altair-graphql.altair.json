@@ -1,5 +1,5 @@
 {
-    "version": "8.5.13",
+    "version": "8.5.15",
     "description": "一款适用于所有平台、功能丰富的 GraphQL 客户端 | A beautiful feature-rich GraphQL Client for all platforms",
     "homepage": "https://altairgraphql.dev",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x64_win.exe",
-            "hash": "6fe75bb86db20eb8fdbdcac72f2cddb9d52dd550f4d06fa633502b441978e2e1"
+            "url": "https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x64_win.exe",
+            "hash": "24917d65ed5a4107ce5aad83cd3ce628f35724f99aacd0623ce59420b9293577"
         }
     },
     "shortcuts": [
