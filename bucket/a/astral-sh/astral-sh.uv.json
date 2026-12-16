@@ -1,5 +1,5 @@
 {
-    "version": "0.13.16",
+    "version": "0.13.17",
     "description": "一个极其快速的 Python 包和项目管理器，用 Rust 编写 | An extremely fast Python package and project manager, written in Rust",
     "homepage": "https://docs.astral.sh/uv",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-x86_64-pc-windows-msvc.zip",
-            "hash": "340717c4fb84fe07e4ffe8fa44c2108626992f7a0c8607dfe780ff7cb915c351"
+            "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-pc-windows-msvc.zip",
+            "hash": "36f0b1614657755db8782842a627bc56f293a6275cfc5d14fa2d62b215646a55"
         },
         "arm64": {
-            "url": "https://github.com/astral-sh/uv/releases/download/0.13.16/uv-aarch64-pc-windows-msvc.zip",
-            "hash": "9d09bd370f43ddaeca5cafab8e4df35388ddd4997a93313c2e7bcb567f7af2c6"
+            "url": "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-pc-windows-msvc.zip",
+            "hash": "7f95115162af9e345304e9b4e3c7a24e0d0e1601220103b4fbffb7c1dd6adfe9"
         }
     },
     "extract_to": "app",
