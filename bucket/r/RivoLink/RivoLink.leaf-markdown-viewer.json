@@ -1,5 +1,5 @@
 {
-    "version": "1.29.3",
+    "version": "1.29.4",
     "description": "一款拥有类图形界面使用体验的终端 Markdown 预览工具 | A terminal-based Markdown previewer with a GUI-like experience",
     "homepage": "https://leaf.rivolink.mg",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RivoLink/leaf/releases/download/1.29.3/leaf-windows-x86_64.exe#/leaf.exe",
-            "hash": "d0e51f585702483f4b93d5716f717e601c039520869d3cfeff957031b9105cf3"
+            "url": "https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-windows-x86_64.exe#/leaf.exe",
+            "hash": "f69db4186441a9d726b21afc67599c8fb76f5fb6d8564d32d77544e90f0bb784"
         }
     },
     "extract_to": "app",
