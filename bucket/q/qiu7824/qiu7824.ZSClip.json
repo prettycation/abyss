@@ -1,5 +1,5 @@
 {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "description": "面向本地办公场景的 Windows 剪贴板增强工具 | A Windows clipboard enhancement tool for local office scenarios",
     "homepage": "https://github.com/qiu7824/zsclip",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qiu7824/zsclip/releases/download/1.0.14/zsclip-v1.0.14-setup.exe",
-            "hash": "e65c12bbfe055501463fa983ba8a3f7ab921e27c05812a33a8e5b4186f7d9b96"
+            "url": "https://github.com/qiu7824/zsclip/releases/download/1.0.15/zsclip-v1.0.15-setup.exe",
+            "hash": "1fe8a9ad89c86e7d24b56370e290bc04843e82dca9b8f4dbcd773f5f5dc92bc4"
         }
     },
     "shortcuts": [
