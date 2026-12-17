@@ -1,5 +1,5 @@
 {
-    "version": "3.5.1",
+    "version": "3.6.0",
     "description": "由 Everything 提供支持的 Windows 任务栏的即时文件搜索集成 | Instant file search integration for the Windows taskbar powered by Everything",
     "homepage": "https://github.com/srwi/EverythingToolbar",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/srwi/EverythingToolbar/releases/download/3.5.1/EverythingToolbar-3.5.1-x64.exe",
-            "hash": "1723f5be91e5b48ba3efeb5eac8be894fb6f0f6f55b76b87ed86ecee6475976a"
+            "url": "https://github.com/srwi/EverythingToolbar/releases/download/3.6.0/EverythingToolbar-3.6.0-x64.exe",
+            "hash": "96390357b7ab7294064c6a5c7d91227c6adef621aaf7f5ab9a8c123d536dfc97"
         }
     },
     "shortcuts": [
