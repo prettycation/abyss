@@ -1,5 +1,5 @@
 {
-    "version": "159.0.8154.59-r1739869",
+    "version": "159.0.8154.108-r1739869",
     "description": "适用于 Windows 64 位的稳定版 Chromium 构建版本 | Stable Chromium build for Windows 64-bit, nothing fancy",
     "homepage": "https://github.com/Hibbiki/chromium-win64",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Hibbiki/chromium-win64/releases/download/v159.0.8154.59-r1739869/mini_installer.exe",
-            "hash": "182275f0ba09fc0e1c8404915092c497ee2b49f4ee35aafccc05207c7b9bf529"
+            "url": "https://github.com/Hibbiki/chromium-win64/releases/download/v159.0.8154.108-r1739869/mini_installer.exe",
+            "hash": "763220720090bcfa5859c58a7699e5578803f5f809b44faa5332c468d93b9b3d"
         }
     },
     "conflicts": [
