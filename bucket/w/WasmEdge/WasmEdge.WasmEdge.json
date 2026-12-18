@@ -1,5 +1,5 @@
 {
-    "version": "0.18.2",
+    "version": "0.19.0",
     "description": "一个轻量级、高性能且可扩展的 WebAssembly 运行时 | A lightweight, high-performance, and extensible WebAssembly runtime",
     "homepage": "https://wasmedge.org",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows-msvc.zip",
-            "hash": "4401e2ef8288256340eeaa18a1eba58fd95e9fa64242743eaa2dfec36eea774c"
+            "url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-windows-msvc.zip",
+            "hash": "0d1da96012360a425510442805d8af10e0dced1c3d159161422e1682a00949bd"
         }
     },
     "extract_to": "app",
