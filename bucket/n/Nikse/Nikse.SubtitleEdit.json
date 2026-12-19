@@ -1,5 +1,5 @@
 {
-    "version": "5.4.0",
+    "version": "5.5.0",
     "description": "Subtitle Edit 是一款免费开源的视频字幕编辑器 | Subtitle Edit is a free and open source editor for video subtitles",
     "homepage": "http://www.nikse.dk/SubtitleEdit",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.4.0/SubtitleEdit-Windows-x64-Setup.exe",
-            "hash": "d7f83a1b618bb881e2f3b5b5ab7e8638b9b98007b2b5e40099bfcb7bb607fa8f"
+            "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.5.0/SubtitleEdit-Windows-x64-Setup.exe",
+            "hash": "1f99f2807df3fa463d458dc937bb92d80740671316bcd08d5c910d319aa7807b"
         }
     },
     "shortcuts": [
