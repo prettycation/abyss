@@ -1,5 +1,5 @@
 {
-    "version": "1.4.5",
+    "version": "1.5.0",
     "description": "速度极快的 JavaScript 运行时、打包工具、测试运行器和包管理器 | Incredibly fast JavaScript runtime, bundler, test runner, and package manager",
     "homepage": "https://bun.sh",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64.zip",
-            "hash": "815ab45ec7f549abf87e6869584b506eab088e24225683957b7e150b47d6de30",
+            "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip",
+            "hash": "a0d14cdac6a3b97cb232fa0786fd371f2634241067e3e6b7f0ed73dcb3054511",
             "extract_dir": "bun-windows-x64"
         }
     },
