@@ -1,5 +1,5 @@
 {
-    "version": "1.25.3131.0",
+    "version": "1.25.3521.0",
     "description": "新的 Windows 终端，为 Windows 提供标签命令行体验 | The new Windows Terminal, a tabbed command line experience for Windows",
     "homepage": "https://github.com/microsoft/terminal",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3131.0/Microsoft.WindowsTerminal_1.25.3131.0_8wekyb3d8bbwe.msixbundle",
-            "hash": "86da5797d0cd1c5fb6f93391517ee13b4fad546c8aa31c7cd46d26684dd6d72f"
+            "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle",
+            "hash": "f348822b94bc54c5c79af65c5061814ef760090e5809c344d9d2570a03147b96"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3131.0/Microsoft.WindowsTerminal_1.25.3131.0_8wekyb3d8bbwe.msixbundle",
-            "hash": "86da5797d0cd1c5fb6f93391517ee13b4fad546c8aa31c7cd46d26684dd6d72f"
+            "url": "https://github.com/microsoft/terminal/releases/download/v1.25.3521.0/Microsoft.WindowsTerminal_1.25.3521.0_8wekyb3d8bbwe.msixbundle",
+            "hash": "f348822b94bc54c5c79af65c5061814ef760090e5809c344d9d2570a03147b96"
         }
     },
     "msix": "Microsoft.WindowsTerminal_8wekyb3d8bbwe",
