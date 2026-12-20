@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-19",
+    "version": "2026-12-20",
     "description": "一个用 Rust 编程语言编写的 Adobe Flash Player 模拟器 | An Adobe Flash Player emulator written in the Rust programming language",
     "homepage": "https://ruffle.rs",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-19/ruffle-nightly-2026_12_19-windows-x86_64.zip",
-            "hash": "e1ca2636407d51f51ed351d26850b986432e298a1b3e5fc90810c30e39520f30"
+            "url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-20/ruffle-nightly-2026_12_20-windows-x86_64.zip",
+            "hash": "f56e6bb596dcc87569697f7729ff4ebd3c0b38807680074f85f16a27873bc292"
         }
     },
     "extract_to": "app",
