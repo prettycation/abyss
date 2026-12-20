@@ -1,5 +1,5 @@
 {
-    "version": "3.7.24",
+    "version": "3.7.27",
     "description": "一款免费的开源笔记和待办事项应用程序 | A free, open source note taking and to-do application",
     "homepage": "https://joplinapp.org",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
-            "hash": "9b528527bf24c4657c35052309437d2798c2ab38f80e32b66f0dedb8daeb3ec9"
+            "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe",
+            "hash": "b05fc4b5655ff0710163901b6753ab2dff85afbbfa95462b447afe0ac995f947"
         }
     },
     "shortcuts": [
