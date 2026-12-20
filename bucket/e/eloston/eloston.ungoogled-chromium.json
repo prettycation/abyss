@@ -1,5 +1,5 @@
 {
-    "version": "159.0.8154.107-1.1",
+    "version": "159.0.8154.112-1.1",
     "description": "不依赖谷歌网络服务的 Google Chromium 浏览器 | Google Chromium without dependency on Google web services",
     "homepage": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.107-1.1/ungoogled-chromium_159.0.8154.107-1.1_installer_x64.exe",
-            "hash": "ab9693d1c32533eb835448c272561a4588b0650a3170513dadba4c2ea950435b"
+            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.112-1.1/ungoogled-chromium_159.0.8154.112-1.1_installer_x64.exe",
+            "hash": "298062690b5367bb1b165eae422e41ca34f27c7fe9ad3b7d562c8d96adb6317d"
         },
         "arm64": {
-            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.107-1.1/ungoogled-chromium_159.0.8154.107-1.1_installer_arm64.exe",
-            "hash": "02726558f2fc799b405c8d0e510c637126b50e25e30ae0c9bed1ab8b3033a6c4"
+            "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.112-1.1/ungoogled-chromium_159.0.8154.112-1.1_installer_arm64.exe",
+            "hash": "334ccb8f0930678c2aee28a0d7b61cbebedd9adedb6eb73778ffc96f4e146c62"
         }
     },
     "conflicts": [
