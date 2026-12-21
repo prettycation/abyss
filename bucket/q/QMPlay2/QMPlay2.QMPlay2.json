@@ -1,5 +1,5 @@
 {
-    "version": "26.08.02",
+    "version": "26.12.21",
     "description": "一款视频和音频播放器，可以播放大多数格式和编解码器 | A video and audio player which can play most formats and codecs",
     "homepage": "https://github.com/zaps166/QMPlay2",
     "license": {
@@ -7,11 +7,11 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zaps166/QMPlay2/releases/download/26.08.02/QMPlay2-Win64-26.08.02-portable.7z",
-            "hash": "1532aeed3b4c9586bf7a3c1a1628162af1aaaf3297416dae4d800da587c15d05"
+            "url": "https://github.com/zaps166/QMPlay2/releases/download/26.12.21/QMPlay2-Win64-26.12.21-portable.7z",
+            "hash": "7fbd8ee2521b5e68d7517d5f415429e112c6bffc3ef5fd166738eaa26c218d7d"
         }
     },
-    "extract_dir": "QMPlay2-Win64-26.08.02-portable",
+    "extract_dir": "QMPlay2-Win64-26.12.21-portable",
     "extract_to": "app",
     "shortcuts": [
         [
