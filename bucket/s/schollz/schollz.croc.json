@@ -1,5 +1,5 @@
 {
-    "version": "11.7.4",
+    "version": "11.7.5",
     "description": "一种能够让任意两台计算机简单且安全地传输文件和文件夹的工具 | A tool that allows any two computers to simply and securely transfer files and folders",
     "homepage": "https://schollz.com/software/croc6",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Windows-64bit.zip",
-            "hash": "5c1befeafe1d4e6fa6d232a1f2ac330e6664b16b81c9cd8cf979bae215372f96"
+            "url": "https://github.com/schollz/croc/releases/download/v11.7.5/croc_v11.7.5_Windows-64bit.zip",
+            "hash": "5cf2b6903f8eff22d4f75d565a012380c6af6d7e91ea1c441bcf34d213cd0372"
         },
         "arm64": {
-            "url": "https://github.com/schollz/croc/releases/download/v11.7.4/croc_v11.7.4_Windows-ARM64.zip",
-            "hash": "1610a21e7f26f9aa8356e8ae3658b0598720ef51df5ff245b7bc72b0ec17398d"
+            "url": "https://github.com/schollz/croc/releases/download/v11.7.5/croc_v11.7.5_Windows-ARM64.zip",
+            "hash": "3d1b8e2868f6d698b81179c4a3a20eb5e3452eda38862bb730630032d33ba73f"
         }
     },
     "extract_to": "app",
