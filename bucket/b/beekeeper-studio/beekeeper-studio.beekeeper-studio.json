@@ -1,5 +1,5 @@
 {
-    "version": "6.3.5",
+    "version": "6.3.6",
     "description": "一款跨平台的 SQL 编辑器和数据库管理器 | A cross-platform SQL editor and database manager",
     "homepage": "https://www.beekeeperstudio.io",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-Setup-6.3.5.exe",
-            "hash": "56cc64d3955282284ec32d734c85565071c8500e4f53f218fd868c52cefff86e"
+            "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.6/Beekeeper-Studio-Setup-6.3.6.exe",
+            "hash": "40845b410b0b5ce9c8e070a72ff98088054bd48109835101c7bc6a738c2d0f27"
         }
     },
     "shortcuts": [
