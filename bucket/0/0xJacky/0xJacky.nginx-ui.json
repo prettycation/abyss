@@ -1,5 +1,5 @@
 {
-    "version": "3.2.0",
+    "version": "3.3.0",
     "description": "另一个适用于 Nginx 的 Web 用户界面 | Yet another Web UI for Nginx",
     "homepage": "https://nginxui.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.2.0/nginx-ui-windows-64.zip",
-            "hash": "5c08143ab88e04f882dd49b0d91512a3d738f5b78656265ecf6e813ca9a11207"
+            "url": "https://github.com/0xJacky/nginx-ui/releases/download/v3.3.0/nginx-ui-windows-64.zip",
+            "hash": "59240b641b01fe4c167f4ec1c976c65c19f6e235c3945ddaab02e267b653d26d"
         }
     },
     "extract_to": "app",
