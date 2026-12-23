@@ -1,5 +1,5 @@
 {
-    "version": "2.6.81",
+    "version": "2.7.0",
     "description": "GPU 加速终端、SSH 工作区，以及你的 AI CLI 会话空间 | A GPU-accelerated terminal, SSH workspace, and home for your AI CLI sessions",
     "homepage": "https://github.com/Kuddev/pebrel",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kuddev/pebrel/releases/download/v2.6.81/Pebrel-v2.6.81-windows-x64-setup.exe",
-            "hash": "379ea4e8e8b5e523289304dfae45d3fa073a31fae48153c0391a0a95d1157c9a"
+            "url": "https://github.com/Kuddev/pebrel/releases/download/v2.7.0/Pebrel-v2.7.0-windows-x64-setup.exe",
+            "hash": "bc0adc0d41a7f1e31284ead09ac08c15506b0cf687a95c820c031b535abc1f6f"
         }
     },
     "shortcuts": [
