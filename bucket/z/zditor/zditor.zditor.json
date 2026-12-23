@@ -1,5 +1,5 @@
 {
-    "version": "2.1.4",
+    "version": "2.1.5",
     "description": "一款类似 Typora 的文档编辑器，拥有更快的性能、智能 AI 辅助和 Git 集成 | A Typora-like document editor with faster performance, smart AI assistance, and Git integration",
     "homepage": "https://www.zditor.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zditor/zditor-docs/releases/download/zditor-v2.1.4/zditor_2.1.4_x64-setup.exe",
-            "hash": "0ecc10be4518d34cf6a7e4239e31bc218727b28ed8561f59b22bb7f9a2a9fb48"
+            "url": "https://github.com/zditor/zditor-docs/releases/download/zditor-v2.1.5/zditor_2.1.5_x64-setup.exe",
+            "hash": "61bc8ff9c4de62cd1933a03e6c8dd7e9ba6457767b50a1038d17c960a56dc241"
         }
     },
     "shortcuts": [
