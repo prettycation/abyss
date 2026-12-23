@@ -1,5 +1,5 @@
 {
-    "version": "1.15.1",
+    "version": "1.16.2",
     "description": "强大的知识库，基于 Markdown 文件 | Powerful knowledge base that works on top of a local folder of plain text Markdown files",
     "homepage": "https://obsidian.md",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
-            "hash": "218c7d30acc065355ce94719dd996d5e2a2347cde3811ea5dc29380583f02b58"
+            "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.exe",
+            "hash": "7091e2cbb364120d9a217a63c9eb95e09998d19cd888d1a5dced8b6f461d7f4c"
         },
         "arm64": {
-            "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.exe",
-            "hash": "218c7d30acc065355ce94719dd996d5e2a2347cde3811ea5dc29380583f02b58"
+            "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.exe",
+            "hash": "7091e2cbb364120d9a217a63c9eb95e09998d19cd888d1a5dced8b6f461d7f4c"
         }
     },
     "bin": "app\\obsidian.exe",
