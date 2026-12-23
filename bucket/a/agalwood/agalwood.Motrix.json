@@ -1,5 +1,5 @@
 {
-    "version": "2.7.1",
+    "version": "2.7.2",
     "description": "一个全功能的下载器 | A full-featured download manager",
     "homepage": "https://motrix.app",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.1/Motrix-2.7.1-win.zip",
-            "hash": "e6eec4ad7f6158df30a142496fde4af83922c0707447f2b060e5d82fe722ad3f"
+            "url": "https://github.com/agalwood/Motrix/releases/download/v2.7.2/Motrix-2.7.2-win.zip",
+            "hash": "42d84bf839b3be70b23336ecd17aeb9723833d0e999a76ba693793df0a160911"
         }
     },
     "extract_to": "app",
