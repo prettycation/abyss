@@ -1,5 +1,5 @@
 {
-    "version": "0.6.1",
+    "version": "0.6.2",
     "description": "一个用于在三窗格视图中编辑差异的用户界面 | A UI for editing diffs in a three-pane view",
     "homepage": "https://github.com/ilyagr/diffedit3",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ilyagr/diffedit3/releases/download/v0.6.1/diffedit3-v0.6.1-x86_64-pc-windows-msvc.zip",
-            "hash": "d2ff623fc9307bd3001a620822ce0715474db1257bda1d81243e314745deed24"
+            "url": "https://github.com/ilyagr/diffedit3/releases/download/v0.6.2/diffedit3-v0.6.2-x86_64-pc-windows-msvc.zip",
+            "hash": "d7fda421d90d0e5746aded4668b2261bfcc4095f034d14356ca502e893d67692"
         }
     },
     "extract_to": "app",
