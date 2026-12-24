@@ -1,5 +1,5 @@
 {
-    "version": "0.85.2",
+    "version": "0.86.0",
     "description": "通过单点登录 (SSO) 、多因素认证 (MFA) 和精细化访问控制，将您的设备接入基于 WireGuard® 的安全 overlay 网络 | Connect your devices into a secure WireGuard®-based overlay network with SSO, MFA and granular access controls",
     "homepage": "https://netbird.io",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_amd64.exe",
-            "hash": "6ea240889a2bd59d7c889cf63374dd9014ec43e42ecf7f01a3729265ff3c1806"
+            "url": "https://github.com/netbirdio/netbird/releases/download/v0.86.0/netbird_installer_0.86.0_windows_amd64.exe",
+            "hash": "d12b65bb29263e45c6d1a7711da34f0738509e90c33a5701d6dc2f09fe367862"
         },
         "arm64": {
-            "url": "https://github.com/netbirdio/netbird/releases/download/v0.85.2/netbird_installer_0.85.2_windows_arm64.exe",
-            "hash": "a22cfaefebadac0df687a0a6480fe42fd4a1ba7e3b788d6dcd596bc9d1c9bb27"
+            "url": "https://github.com/netbirdio/netbird/releases/download/v0.86.0/netbird_installer_0.86.0_windows_arm64.exe",
+            "hash": "671e63cda45bd0468f3db5c73123ca71691147629b388a6ff2b8e67c4fddab76"
         }
     },
     "location": "$env:ProgramFiles\\Netbird",
