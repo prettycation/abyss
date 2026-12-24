@@ -1,5 +1,5 @@
 {
-    "version": "1.7.3",
+    "version": "1.7.4",
     "description": "一款开源、简洁、高颜值的酷狗音乐第三方客户端 | An open-source, concise, and aesthetically pleasing third-party client for KuGou Music",
     "homepage": "https://music.moekoe.cn",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iAJue/MoeKoeMusic/releases/download/v1.7.3/MoeKoe_Music_Setup_v1.7.3.exe",
-            "hash": "83485a661bbc3a1ec11bcbc448404c0b38dcd66b84966487a0a0c0f31ec57465"
+            "url": "https://github.com/iAJue/MoeKoeMusic/releases/download/v1.7.4/MoeKoe_Music_Setup_v1.7.4.exe",
+            "hash": "74d436d4ea7dffd6a554871545ef5a32417759ba7d27b535d5aed4a5f120adec"
         }
     },
     "shortcuts": [
