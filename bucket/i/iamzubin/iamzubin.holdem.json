@@ -1,5 +1,5 @@
 {
-    "version": "3.3.0",
+    "version": "3.3.1",
     "description": "一款开源应用程序，它提供了一个临时的拖放存放区域，以便在桌面上更轻松地进行文件管理和多任务处理 | An open-source app that provides a temporary drag-and-drop holding area for easier file management and multitasking on desktop",
     "homepage": "https://github.com/iamzubin/holdem",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iamzubin/holdem/releases/download/3.3.0/holdem_3.3.0_x64-setup.exe",
-            "hash": "9cffc95ccc04fccc28c27df38a0cc4223fbe88e0246177ad8cdc7a7e28bc90ac"
+            "url": "https://github.com/iamzubin/holdem/releases/download/3.3.1/holdem_3.3.1_x64-setup.exe",
+            "hash": "ef6a8e1616c40bcea5d58fab9d911c4e7b94ff79170e1b4d634ac2b7d4be0681"
         }
     },
     "shortcuts": [
