@@ -1,5 +1,5 @@
 {
-    "version": "2.0.2",
+    "version": "2.0.3",
     "description": "一个漂亮，快速，完全开源的邮件客户端 | A beautiful, fast and fully open source mail client",
     "homepage": "https://github.com/Foundry376/Mailspring",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Foundry376/Mailspring/releases/download/2.0.2/MailspringSetup.exe",
-            "hash": "1e8aaeec7886f6d402f72d3f228fa4e9e031a301068bffa79cf10b3c6e644324"
+            "url": "https://github.com/Foundry376/Mailspring/releases/download/2.0.3/MailspringSetup.exe",
+            "hash": "e0aa87e618694fa0d1814dd0618643eafa0584e9099ff9bb0252d9a640070297"
         }
     },
     "location": "$env:LocalAppData\\Mailspring",
