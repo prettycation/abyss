@@ -1,5 +1,5 @@
 {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "适用于你喜爱的终端的魅力十足的 AI coding agent | The glamourous AI coding agent for your favourite terminal",
     "homepage": "https://github.com/charmbracelet/crush",
     "license": {
@@ -7,14 +7,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_x86_64.zip",
-            "hash": "b8375c4bd3ef83fb637b255c5ca745b1a1cc6f90c58939cba140360230f78780",
-            "extract_dir": "crush_1.1.0_Windows_x86_64"
+            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Windows_x86_64.zip",
+            "hash": "89ab212e7f59f2ddd9d1ca29838f3b3f6b58e53a790ef1268de3899ebf66ead7",
+            "extract_dir": "crush_1.2.0_Windows_x86_64"
         },
         "arm64": {
-            "url": "https://github.com/charmbracelet/crush/releases/download/v1.1.0/crush_1.1.0_Windows_arm64.zip",
-            "hash": "21d61db92081cc983831244268a7fadd72edddc82c9bd25cb86d118aae5a8c17",
-            "extract_dir": "crush_1.1.0_Windows_arm64"
+            "url": "https://github.com/charmbracelet/crush/releases/download/v1.2.0/crush_1.2.0_Windows_arm64.zip",
+            "hash": "f9457205947862d15fe7ff2e85bc3879c6a32eb8571e7b31fe1ea6c4f6e9cb3d",
+            "extract_dir": "crush_1.2.0_Windows_arm64"
         }
     },
     "extract_to": "app",
