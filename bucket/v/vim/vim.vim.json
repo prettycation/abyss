@@ -1,5 +1,5 @@
 {
-    "version": "9.2.1571",
+    "version": "9.2.1584",
     "description": "一个高度可配置的文本编辑器，可高效创建和更改任何类型的文本 | A highly configurable text editor built to make creating and changing any kind of text very efficient",
     "homepage": "https://www.vim.org",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1571/gvim_9.2.1571_x64.zip",
-            "hash": "7d2dbc8d7a47ea2faa364af017bdebff6e1309697fbb10e7542131b5710292f8"
+            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1584/gvim_9.2.1584_x64.zip",
+            "hash": "73b0f717e99df02646016b1ac285386aeb5c7b2e79d4ee18a9ff9bd19b369367"
         },
         "arm64": {
-            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1571/gvim_9.2.1571_arm64.zip",
-            "hash": "fbffb91001a4bef3c0e9b48c4973194148719a3a7219466c76d582a7d264a56e"
+            "url": "https://github.com/vim/vim-win32-installer/releases/download/v9.2.1584/gvim_9.2.1584_arm64.zip",
+            "hash": "100f78244b68b4de2ae88ac302700f64c7faed1420831eb66e3e909341221f4d"
         }
     },
     "extract_dir": "vim\\vim92",
