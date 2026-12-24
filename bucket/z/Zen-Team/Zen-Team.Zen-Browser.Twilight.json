@@ -1,5 +1,5 @@
 {
-    "version": "1.29t-2026-12-22",
+    "version": "1.29t-2026-12-23",
     "description": "一款基于火狐的浏览器，旨在将您的工作效率提升到新高度 | A firefox-based browser with the aim of pushing your productivity to a new level",
     "homepage": "https://zen-browser.app",
     "license": {
@@ -8,11 +8,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.installer.exe",
-            "hash": "b071d7d0be295f5b2fbbca9dc4622039935c341c09601b13ad7668698fce788b"
+            "hash": "4c1e16656247260c71d84d8b86c1f4a980cf8aa8353d8387ec8f2a66b1ec4dbf"
         },
         "arm64": {
             "url": "https://github.com/zen-browser/desktop/releases/download/twilight-1/zen.installer-arm64.exe",
-            "hash": "0b56aaf6a9f65147206481c3d8fc36d79a7115fe850317fd2082956df0bf7317"
+            "hash": "bab9aab20db2cc4144420121b676ff48ec8590c611d4d7b4632d33e3bc51170b"
         }
     },
     "conflicts": [
