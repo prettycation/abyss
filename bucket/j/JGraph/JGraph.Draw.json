@@ -1,5 +1,5 @@
 {
-    "version": "33.0.6",
+    "version": "33.0.9",
     "description": "一款基于 Electron 的桌面绘图应用程序，它封装了 draw.io 核心编辑器 | A diagramming desktop app based on Electron that wraps the core draw.io editor",
     "homepage": "https://www.diagrams.net",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.6/draw.io-33.0.6-windows.zip",
-            "hash": "1f8cc2fee8353e7b064a781601b50d7389ec5ff731056d1b3790b78a7e018e7c"
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows.zip",
+            "hash": "699fe8b0755f94979fc12f160faba1421e663ee4f7c67bcff08366a2b3c1d60b"
         }
     },
     "extract_to": "app",
