@@ -1,5 +1,5 @@
 {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "description": "一款功能强大、速度快、直观的纯文本会计工具，具有 CLI、TUI 和 Web 界面 | Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces",
     "homepage": "https://hledger.org",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/simonmichael/hledger/releases/download/2.0.1/hledger-windows-x64.zip",
-            "hash": "0ef65c5a504178279e81843d58b84b444a7c66f7dd5d9546882d4f67d213c39c"
+            "url": "https://github.com/simonmichael/hledger/releases/download/2.0.2/hledger-windows-x64.zip",
+            "hash": "7bfe7a672c0706fea91f92d6ed6978e9abb45c4c3334a3de7a8e46403e42fbf1"
         }
     },
     "extract_to": "app",
