@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.4",
+    "version": "2026.12.24",
     "description": "一款基于本地优先模式、支持 Markdown 语法的笔记应用，内置 Git 客户端并集成人工智能功能 | A local-first, Markdown-based note app with a built-in Git client and AI integration",
     "homepage": "https://tolaria.md",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/refactoringhq/tolaria/releases/download/v2026-12-04/Tolaria_2026.12.4_x64-setup.exe",
-            "hash": "9bfaa4fecdbd54945d3bb04211403c1c5cfa85817fe462e8caf690e6ddf6720d"
+            "url": "https://github.com/refactoringhq/tolaria/releases/download/v2026-12-24/Tolaria_2026.12.24_x64-setup.exe",
+            "hash": "01fa96402f3fe9b931d680e4ba9f39872a26327caa71daad5825303f77eeb80b"
         }
     },
     "shortcuts": [
