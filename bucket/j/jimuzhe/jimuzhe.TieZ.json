@@ -1,5 +1,5 @@
 {
-    "version": "0.3.3",
+    "version": "1.0.0",
     "description": "一款跨平台剪贴板管理器，具备历史记录、标签、同步、隐私保护和快速日常工作流功能 | A cross-platform clipboard manager with history, tags, sync, privacy protection, and fast daily workflows",
     "homepage": "https://tiez.name666.top",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v0.3.3/TieZ_0.3.3_x64-setup.exe",
-            "hash": "fd804a88de981a44c45ed25d5bbaae3f80c1ff175d72d59998d3d508aa7db25b"
+            "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v1.0.0/TieZ_1.0.0_x64-setup.exe",
+            "hash": "2bb3e2b99b4a940a90079d2a20ecd00d54b0891a276e6bb2f70d27cf65482f74"
         }
     },
     "shortcuts": [
