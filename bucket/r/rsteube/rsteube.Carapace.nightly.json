@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-24",
+    "version": "2026-12-25",
     "description": "多 shell、多命令、参数补全器 | multi-shell, multi-command, argument completer",
     "homepage": "https://carapace.sh",
     "license": {
@@ -15,12 +15,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/carapace-sh/nightly/releases/download/2026-12-24/carapace-bin_1.8.6-SNAPSHOT-5d33a1e5d_windows_amd64.zip",
-            "hash": "0ad07c69f79edaf1d83057866308a813beb695030a47ba71e62bbd441a3c62d2"
+            "url": "https://github.com/carapace-sh/nightly/releases/download/2026-12-25/carapace-bin_1.8.6-SNAPSHOT-939caa113_windows_amd64.zip",
+            "hash": "85c873e7e089b4edb72825c598abbd2af3424913f239ce3a554f98a692ed9a97"
         },
         "arm64": {
-            "url": "https://github.com/carapace-sh/nightly/releases/download/2026-12-24/carapace-bin_1.8.6-SNAPSHOT-5d33a1e5d_windows_arm64.zip",
-            "hash": "7ce50d3713eae151528b0154b37d7d589c3df019a9bb6469ea4f241a189d8cc8"
+            "url": "https://github.com/carapace-sh/nightly/releases/download/2026-12-25/carapace-bin_1.8.6-SNAPSHOT-939caa113_windows_arm64.zip",
+            "hash": "5a7523f343f1443cc58dbf461a0dc702f9f43621a6bbfa99ed6d08a12a6dc8f9"
         }
     },
     "conflicts": [
