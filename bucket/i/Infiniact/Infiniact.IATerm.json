@@ -1,5 +1,5 @@
 {
-    "version": "1.2.19",
+    "version": "1.2.21",
     "description": "集成 AI 能力的下一代远程终端应用，支持多工作空间、SSH 连接和智能命令执行 | Next-gen AI-powered remote terminal with multi-workspace, SSH connections and intelligent command execution",
     "homepage": "https://www.iaterm.ai",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/infiniact/homebrew-iaterm/releases/download/v1.2.19/IATerm_1.2.19_x64-setup.exe",
-            "hash": "27b00d571561db97f50a218109e0d8acc8920098f47dc7f56f64a1f471db3a50"
+            "url": "https://github.com/infiniact/homebrew-iaterm/releases/download/v1.2.21/IATerm_1.2.21_x64-setup.exe",
+            "hash": "7241c8403cdd476a018f484cab42f2760e89ec5a9614200ba26d0f373c3c9cfe"
         }
     },
     "shortcuts": [
