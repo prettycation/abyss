@@ -1,5 +1,5 @@
 {
-    "version": "3.10.5",
+    "version": "3.10.6",
     "description": "免费开源的媒体服务器，为动漫爱好者提供丰富功能 | Free and open-source media server packed with features for anime and manga enthusiasts",
     "homepage": "https://seanime.rahim.app",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/5rahim/seanime/releases/download/v3.10.5/seanime-denshi-3.10.5_Windows_x64.exe",
-            "hash": "73c5247bb88f4203c5bc1464590206bf1890f0dade1745f3c31c2cd26abcf12f"
+            "url": "https://github.com/5rahim/seanime/releases/download/v3.10.6/seanime-denshi-3.10.6_Windows_x64.exe",
+            "hash": "5b81f8b0538c5b27eba7398b575fa5f744d25ff499943c01b20682d75316283a"
         }
     },
     "shortcuts": [
