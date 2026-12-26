@@ -1,5 +1,5 @@
 {
-    "version": "0.27.4",
+    "version": "0.27.5",
     "description": "一款注重隐私、本地优先、开源且即用型的 Notion 与 Miro 替代方案 | A privacy-focused, local-first, open-source, and ready-to-use alternative for Notion & Miro",
     "homepage": "https://affine.pro",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-x64.nsis.exe",
-            "hash": "80b6168bcdd3776b00b311386f60525e0d9ee90aef0e212b779087f3c8299f3c"
+            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-x64.nsis.exe",
+            "hash": "912ad229f9fb2d75e9e8499d92c88f8e617ab494c5bbe11370eb4a6a3b8a1d5a"
         },
         "arm64": {
-            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-windows-arm64.nsis.exe",
-            "hash": "83098b396b1e8b6c9fa8cb5aec2d532fa45a9d6a9d53259decac8bc8496e7d03"
+            "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-windows-arm64.nsis.exe",
+            "hash": "18d7649b0c17e597c3726ccf92c4ad06d7292c1b1218c67efef06b873af9e1d7"
         }
     },
     "shortcuts": [
