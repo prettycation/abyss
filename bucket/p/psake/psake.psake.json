@@ -1,12 +1,12 @@
 {
-    "version": "5.0.4",
+    "version": "5.0.5",
     "description": "一个用 PowerShell 编写的构建自动化工具 | A build automation tool written in PowerShell",
     "homepage": "https://psake.dev",
     "license": {
         "identifier": "MIT"
     },
-    "url": "https://cdn.powershellgallery.com/packages/psake.5.0.4.nupkg",
-    "hash": "729b6161fa19e62ac0154c777eae76098ceb0b69292aedb3ce70e2e283ea319e",
+    "url": "https://cdn.powershellgallery.com/packages/psake.5.0.5.nupkg",
+    "hash": "2ae246711761bdc6b31c5febccd153c77c626a99bba8c03cd5b671a9d11bd2af",
     "psmodule": {
         "name": "psake"
     },
