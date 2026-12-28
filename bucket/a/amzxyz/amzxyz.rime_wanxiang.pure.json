@@ -1,5 +1,5 @@
 {
-    "version": "18.4.2",
+    "version": "18.4.3",
     "description": "Rime 小狼毫配置: 万象拼音输入方案 (精简版) | Rime Weasel Configuration: Wanxiang-Pinyin (pure)",
     "homepage": "https://amzxyz.github.io/rime-wanxiang",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.4.2/rime-wanxiang-pure.zip",
-    "hash": "e423b7bda9aa69ea1887837d6f0481baa48b82e36c06e222014cab0b792c3e0a",
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/download/v18.4.3/rime-wanxiang-pure.zip",
+    "hash": "3d02b514bf07d6ed3a67b12d9e8d338f712d00155a94fc86271756897e67241e",
     "conflicts": [
         "amzxyz.rime_wanxiang",
         "amzxyz.rime_wanxiang.base",
