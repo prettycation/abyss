@@ -1,5 +1,5 @@
 {
-    "version": "20261025",
+    "version": "20261229",
     "description": "Rime 小狼毫词库: 萌娘百科词库 (无声调) | Rime Weasel Dictionary: Moetype (toneless)",
     "homepage": "https://github.com/suiginko/moetype",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/suiginko/moetype/releases/download/20261025/toneless_moe.dict.yaml",
-    "hash": "f01d1cc837bedb628dff909c5c970ce0efec02648c4ec7a8327fd7365e7571dd",
+    "url": "https://github.com/suiginko/moetype/releases/download/20261229/toneless_moe.dict.yaml",
+    "hash": "281b5770ca517f9e53d46643f3c0597ccfeab76866015e5c2e032dfa988f63e6",
     "conflicts": [
         "suiginko.moetype.flypy",
         "suiginko.moetype.moqi",
