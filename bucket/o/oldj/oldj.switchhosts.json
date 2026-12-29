@@ -1,5 +1,5 @@
 {
-    "version": "5.0.3",
+    "version": "5.0.4",
     "description": "一个管理、切换多个 hosts 方案的工具，快速切换 hosts | An App for hosts management & switching. Switch hosts quickly",
     "homepage": "https://switchhosts.app",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oldj/SwitchHosts/releases/download/v5.0.3/SwitchHosts-5.0.3-windows-x64-setup.exe",
-            "hash": "0f0af3e5f4bae316eede8ff1299f15e7cca8da81be33e3aac7153a278d434ed1"
+            "url": "https://github.com/oldj/SwitchHosts/releases/download/v5.0.4/SwitchHosts-5.0.4-windows-x64-setup.exe",
+            "hash": "88c3377a2616014ae3c19af9b2d7750c736240945bc3a4031a85dcd6fe2a3507"
         },
         "arm64": {
-            "url": "https://github.com/oldj/SwitchHosts/releases/download/v5.0.3/SwitchHosts-5.0.3-windows-arm64-setup.exe",
-            "hash": "b3bea32d1fb489af5acf21bcf58fab1eaf0b5b15c417abd8caec6583c834ad40"
+            "url": "https://github.com/oldj/SwitchHosts/releases/download/v5.0.4/SwitchHosts-5.0.4-windows-arm64-setup.exe",
+            "hash": "8eaa5843387371a7d6f4653d784876cc51384bd4f64533891a1837098f3ba0f8"
         }
     },
     "shortcuts": [
