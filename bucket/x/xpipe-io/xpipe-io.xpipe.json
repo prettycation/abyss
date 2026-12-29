@@ -1,5 +1,5 @@
 {
-    "version": "25.4",
+    "version": "25.5",
     "description": "一种新型的 shell 连接枢纽和远程文件管理器，它允许你从本地机器访问你的整个服务器基础设施 | A new type of shell connection hub and remote file manager that allows you to access your entire server infrastructure from your local machine",
     "homepage": "https://xpipe.io",
     "license": {
@@ -7,15 +7,15 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-portable-windows-x86_64.zip",
-            "hash": "eb047ec507ef4a8403d0d24541a13676254f9b34ed57dfd77eed5070a10af840"
+            "url": "https://github.com/xpipe-io/xpipe/releases/download/25.5/xpipe-portable-windows-x86_64.zip",
+            "hash": "6cc971fba5b7c4cac9dd4769e84aa2bb0ee0096a53f39ca36c551db44230230d"
         },
         "arm64": {
-            "url": "https://github.com/xpipe-io/xpipe/releases/download/25.4/xpipe-portable-windows-arm64.zip",
-            "hash": "f5a35a4b74930bbc84f14575bb00273ef27c2f9883ca09f8dcb93b2293bb37c8"
+            "url": "https://github.com/xpipe-io/xpipe/releases/download/25.5/xpipe-portable-windows-arm64.zip",
+            "hash": "8c3e4c3366053ccae44030dbaff257fc56bbe349e3c693811654a0e3a02cd98a"
         }
     },
-    "extract_dir": "xpipe-25.4",
+    "extract_dir": "xpipe-25.5",
     "extract_to": "app",
     "bin": "app\\xpipe.exe",
     "shortcuts": [
