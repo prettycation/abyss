@@ -1,5 +1,5 @@
 {
-    "version": "2.2.4",
+    "version": "2.2.5",
     "description": "面向 Windows 桌面工作的本地优先时间追踪工具 | Local-first time tracking for Windows desktop work",
     "homepage": "https://github.com/Ceceliaee/patina",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.2.4/Patina_2.2.4_x64-setup.exe",
-            "hash": "659b3e8af3b309efa1c893df4ad85e842cacee22f14fc953fea1636ca1b3115d"
+            "url": "https://github.com/Ceceliaee/patina/releases/download/v2.2.5/Patina_2.2.5_x64-setup.exe",
+            "hash": "061e1a2600f7491bbcfb2dffc009279702e321a7571a58b322e2010a3da12ad2"
         }
     },
     "shortcuts": [
