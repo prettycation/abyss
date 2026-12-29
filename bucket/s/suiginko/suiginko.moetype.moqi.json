@@ -1,5 +1,5 @@
 {
-    "version": "20261025",
+    "version": "20261229",
     "description": "Rime 小狼毫词库: 萌娘百科词库 (墨奇) | Rime Weasel Dictionary: Moetype (moqi)",
     "homepage": "https://github.com/suiginko/moetype",
     "license": {
@@ -11,8 +11,8 @@
         "rime": "abyss/Rime.Weasel",
         "model": "abyss/amzxyz.rime_wanxiang.model"
     },
-    "url": "https://github.com/suiginko/moetype/releases/download/20261025/moqi_moe.dict.yaml",
-    "hash": "a7a91363ca6a78c4ad5d66cc2ccbda3fc15b8d0f98196b1e5d9c2c9e18e188fe",
+    "url": "https://github.com/suiginko/moetype/releases/download/20261229/moqi_moe.dict.yaml",
+    "hash": "f42d1229401246d2ed5b33cdfc7da0283250f667a5c38634033188b270ce2074",
     "conflicts": [
         "suiginko.moetype.flypy",
         "suiginko.moetype.moqi",
