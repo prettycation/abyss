@@ -1,5 +1,5 @@
 {
-    "version": "2.43.3",
+    "version": "2.43.4",
     "description": "屏幕、摄像头和画板录像，并有内置编辑器 | Screen, webcam and sketchboard recorder with an integrated editor",
     "homepage": "https://www.screentogif.com",
     "license": {
@@ -13,12 +13,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Portable.x64.zip",
-            "hash": "c948ccac81783dec81416301a8e8618ed157d5f2cf3023dfe2626f0cef2b0a2f"
+            "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.x64.zip",
+            "hash": "4681fa7c0b6df37c63d663e79b9a83c7661da02ea977d8c63e84b75d42e3b06d"
         },
         "arm64": {
-            "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.3/ScreenToGif.2.43.3.Portable.Arm64.zip",
-            "hash": "71ffd876afa010a5910386a1047a23ae8748909771d72c1f329d6ceaf3d2c4c6"
+            "url": "https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.4/ScreenToGif.2.43.4.Portable.Arm64.zip",
+            "hash": "f47e3dde25e74bbdaa12d570228dea92922ac32a65c1042055739d23d7571ba6"
         }
     },
     "extract_to": "app",
