@@ -1,5 +1,5 @@
 {
-    "version": "26.06",
+    "version": "26.07",
     "description": "一个拥有极高压缩比的开源压缩软件 | A file archiver with a high compression ratio",
     "homepage": "https://7-zip.org",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.msi#/dl.msi_",
-            "hash": "6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f"
+            "url": "https://github.com/ip7z/7zip/releases/download/26.07/7z2607-x64.msi#/dl.msi_",
+            "hash": "0b3eed0aafd44d1a22052d84f487ab563fc05ba46260c3181436f2b9f4c3b82b"
         }
     },
     "location": "$env:ProgramFiles\\7-Zip",
