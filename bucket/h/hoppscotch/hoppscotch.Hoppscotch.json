@@ -1,5 +1,5 @@
 {
-    "version": "26.11.1-0",
+    "version": "26.12.0-0",
     "description": "一款可跨平台运行的桌面应用程序，助力你创建和管理各类 API 请求 | A cross-platform desktop application that helps you create and manage API requests",
     "homepage": "https://hoppscotch.com",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_SelfHost_win_x64_portable.zip",
-            "hash": "a4b752f94adfe2eb6ecf5297ab4af4f5fbb41edae56608f149fb42038006b53e"
+            "url": "https://github.com/hoppscotch/releases/releases/download/v26.12.0-0/Hoppscotch_SelfHost_win_x64_portable.zip",
+            "hash": "844c520654b79ff7511ca9012263733d2941f5766f796e76df945a46e6b19381"
         }
     },
     "extract_to": "app",
