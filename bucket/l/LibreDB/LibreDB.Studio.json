@@ -1,5 +1,5 @@
 {
-    "version": "2.8.0",
+    "version": "2.9.0",
     "description": "一款基于网页的 SQL 集成开发环境，支持 PostgreSQL、MySQL、SQLite、Oracle、SQL Server、MongoDB 和 Redis，具备 AI 查询辅助功能 | Web-based SQL IDE for PostgreSQL, MySQL, SQLite, Oracle, SQL Server, MongoDB, and Redis with AI query assistance",
     "homepage": "https://libredb.org",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/libredb/libredb-studio/releases/download/2.8.0/libredb-studio-standalone-2.8.0-win32-x64.zip",
-            "hash": "30bc6e6419d009b1cf91a6fa1b933829232026cb8aa16c85bb552abb723755c1"
+            "url": "https://github.com/libredb/libredb-studio/releases/download/2.9.0/libredb-studio-standalone-2.9.0-win32-x64.zip",
+            "hash": "c6c14c76a79953bcea2d7cc69b959f989d6f2db68afc4b391479801b068f5302"
         }
     },
     "extract_to": "app",
