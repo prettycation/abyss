@@ -1,5 +1,5 @@
 {
-    "version": "0.9.8",
+    "version": "0.10.0",
     "description": "一个基于 Flutter (Dart) 实现的简易本地音乐播放器 | A simple music player implemented using Flutter (Dart)",
     "homepage": "https://github.com/xiaobaimc/myune_music",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xiaobaimc/myune_music/releases/download/v0.9.8/MyuneMusic_v0.9.8_windows-x64.zip",
-            "hash": "270a6ca8aa6275fd11bdcfd1f60b740ebc0b06b6a3a7fcc5f862248c37e97e33"
+            "url": "https://github.com/xiaobaimc/myune_music/releases/download/v0.10.0/MyuneMusic_v0.10.0_windows-x64.zip",
+            "hash": "a2ff7be5faf89d7ae8c815981980a6db572dd9d6e13a9665c51722ee4e08c48f"
         }
     },
     "extract_to": "app",
