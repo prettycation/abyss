@@ -1,5 +1,5 @@
 {
-    "version": "0.7.3",
+    "version": "0.7.4",
     "description": "一款开源、纯本地 AI Prompt 管理工具，帮助你高效管理、版本控制和复用 Prompt | An open-source, local-first AI prompt management tool that helps you efficiently manage, version-control, and reuse your prompts",
     "homepage": "https://github.com/legeling/PromptHub",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/legeling/PromptHub/releases/download/v0.7.3/PromptHub-Setup-0.7.3-x64.exe",
-            "hash": "f593a63f854dd492b76d76ca84d58302f2a34a7b44e8a58d216f92c5698d929f"
+            "url": "https://github.com/legeling/PromptHub/releases/download/v0.7.4/PromptHub-Setup-0.7.4-x64.exe",
+            "hash": "dc25450cc0ee5cbabd242698cc56563bfa77c8db4787c1f81f4a2730f1e4b8f7"
         },
         "arm64": {
-            "url": "https://github.com/legeling/PromptHub/releases/download/v0.7.3/PromptHub-Setup-0.7.3-arm64.exe",
-            "hash": "a18a901deca41a40087a157ba634d2ade7e7debf901dd33ad69a87df25703d8d"
+            "url": "https://github.com/legeling/PromptHub/releases/download/v0.7.4/PromptHub-Setup-0.7.4-arm64.exe",
+            "hash": "4564f40d174cebd88eb9949e9484e064f2c5a47797025f1a5e34e662fbdacfaf"
         }
     },
     "shortcuts": [
