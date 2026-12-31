@@ -1,12 +1,12 @@
 {
-    "version": "7.9",
+    "version": "8.0",
     "description": "(NL: No-Ligature, NF: Nerd Font, CN: Chinese) 一款开源的 2:1 等宽字体 | (NL: No-Ligature, NF: Nerd Font, CN: Chinese) An open source 2:1 monospaced font",
     "homepage": "https://github.com/subframe7536/maple-font",
     "license": {
         "identifier": "OFL-1.1"
     },
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v7.9/MapleMonoNL-NF-CN.zip",
-    "hash": "6103d3a73d0095de6b34e709f3ecaf1147e35ab7717c03068e07c0bb0a8efa2e",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMonoNL-NF-CN.zip",
+    "hash": "df574766a11bbfe2be76cbbf548f567f66934761f433a5dcf450f16fdf0698d4",
     "conflicts": [
         "subframe7536.Maple-Mono.NL-NF-CN",
         "subframe7536.Maple-Mono.NL-NF-CN-Unhinted"
