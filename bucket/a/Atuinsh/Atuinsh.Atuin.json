@@ -1,5 +1,5 @@
 {
-    "version": "18.30.0",
+    "version": "18.30.1",
     "description": "Atuin 使用 SQLite 数据库取代你现有的命令行历史记录，并为你的命令记录额外的上下文信息 | Atuin replaces your existing shell history with a SQLite database, and records additional context for your commands",
     "homepage": "https://atuin.sh",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-x86_64-pc-windows-msvc.zip",
-            "hash": "8b16acf8c00b43761f73887682e03fc505ad0f91763886552361a6123da9cc9c"
+            "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-pc-windows-msvc.zip",
+            "hash": "a6726ef0737d9275f02ff1f210f0f0a8a95d2a9609e16aaf98a47bc899a1783e"
         }
     },
     "extract_to": "app",
