@@ -1,5 +1,5 @@
 {
-    "version": "0.100.0",
+    "version": "0.101.0",
     "description": "一款极速、现代化、优先本地运行的 SSH/SFTP/串口客户端 | A lightning-fast, modern, local-first SSH/SFTP/Serial client",
     "homepage": "https://voltius.app",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/VoltiusApp/voltius/releases/download/v0.100.0/Voltius_0.100.0_x64-setup.exe",
-            "hash": "95fd8f7148553988114a6d234b335ff107930bc0c79a11a8fd85f421771b1cd9"
+            "url": "https://github.com/VoltiusApp/voltius/releases/download/v0.101.0/Voltius_0.101.0_x64-setup.exe",
+            "hash": "ab655f90fa7447185718662bf9d937b3552e3fa64f8f456551d0c5b968c6072a"
         },
         "arm64": {
-            "url": "https://github.com/VoltiusApp/voltius/releases/download/v0.100.0/Voltius_0.100.0_arm64-setup.exe",
-            "hash": "9e147c1bd7ad6d5e5917890ddb6f14f67bec1ad58024a91e511a6ab847f39b79"
+            "url": "https://github.com/VoltiusApp/voltius/releases/download/v0.101.0/Voltius_0.101.0_arm64-setup.exe",
+            "hash": "825f16ec1546a62268850a8f5e911c78a819964b351b01f22f97d009442e357e"
         }
     },
     "shortcuts": [
