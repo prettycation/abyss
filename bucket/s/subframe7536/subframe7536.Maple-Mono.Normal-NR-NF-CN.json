@@ -1,12 +1,12 @@
 {
-    "version": "8.0",
+    "version": "8.1",
     "description": "(Normal: --normal preset, NR: Narrow, NF: Nerd Font, CN: Chinese) 一款开源的 2:1 等宽字体 | (Normal: --normal preset, NR: Narrow, NF: Nerd Font, CN: Chinese) An open source 2:1 monospaced font",
     "homepage": "https://github.com/subframe7536/maple-font",
     "license": {
         "identifier": "OFL-1.1"
     },
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMonoNormalNR-NF-CN-unhinted.zip",
-    "hash": "88aefeec7003c6634637d8f399fc5a22c5aed998be569ceb2290a4df805af22f",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.1/MapleMonoNormalNR-NF-CN-unhinted.zip",
+    "hash": "c464da6cc5fca51a57fc8a6da4ae8a406bbddace1beac6b85528a067f3847a1a",
     "conflicts": [
         "subframe7536.Maple-Mono.Normal-NR-NF-CN",
         "subframe7536.Maple-Mono.Normal-NR-NF-CN-Unhinted"
