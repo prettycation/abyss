@@ -1,5 +1,5 @@
 {
-    "version": "0.5.8",
+    "version": "0.5.9",
     "description": "微内核 AI Agent | A microkernel AI agent",
     "homepage": "https://opensquilla.ai",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/opensquilla/opensquilla/releases/download/v0.5.8/OpenSquilla-0.5.8-win-x64.exe",
-            "hash": "3d894c726a9fe3e57d2fb844b9a709449bca35e7aabc761bd8562feceae97fe0"
+            "url": "https://github.com/opensquilla/opensquilla/releases/download/v0.5.9/OpenSquilla-0.5.9-win-x64.exe",
+            "hash": "131c554ddf0bd6b2727ca1fc61720230b66d538eaaebfd3a1958151410ed4152"
         }
     },
     "shortcuts": [
