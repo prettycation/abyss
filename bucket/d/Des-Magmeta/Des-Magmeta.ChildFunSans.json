@@ -1,12 +1,12 @@
 {
-    "version": "1.300",
+    "version": "1.400",
     "description": "游趣体 - 一款开源简体中文字体，基于 Fontworks 的 Stick 衍生 | Child Fun Sans - An open-source Chinese font derived from Fontworks' Stick",
     "homepage": "https://github.com/Des-Magmeta/ChildFunSans",
     "license": {
         "identifier": "OFL-1.1"
     },
-    "url": "https://github.com/Des-Magmeta/ChildFunSans/releases/download/v1.300/ChildFunSans.ttf",
-    "hash": "319db9f9195c1b0b45e0bcd2fe320ecd5f91ed0a489be3bdbea7474e2d3a8b4a",
+    "url": "https://github.com/Des-Magmeta/ChildFunSans/releases/download/v1.400/ChildFunSans.ttf",
+    "hash": "74475f16c18ff78340c8c6e81ee9b92c431bf28aa10e66207d37b228c7015ff9",
     "font": true,
     "pre_install": [
         "if (!$bucket) { $bucket = 'abyss' }",
