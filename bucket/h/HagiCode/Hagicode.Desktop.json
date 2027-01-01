@@ -1,5 +1,5 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "description": "本地化 AI 代码助手，隐私保护，效率提升 | Localized AI code assistant, privacy protection, enhanced efficiency",
     "homepage": "https://hagicode.com/desktop",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/HagiCode-org/desktop/releases/download/v0.9.0/Hagicode.Desktop.Setup.0.9.0-unsigned.exe",
-            "hash": "f41ffc26c5ee01240cfa412e76bdfbca5b2353762a53803967c3d65bdbe70450"
+            "url": "https://github.com/HagiCode-org/desktop/releases/download/v0.10.0/Hagicode.Desktop.Setup.0.10.0-unsigned.exe",
+            "hash": "b214969b818fb2c3e38b64f2b91cb3a4c0fbbc314a65c7dc8f943bdcebcbb98f"
         }
     },
     "shortcuts": [
