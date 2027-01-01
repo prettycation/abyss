@@ -1,5 +1,5 @@
 {
-    "version": "0.24.4",
+    "version": "0.24.5",
     "description": "一款全面的生产力工具，旨在帮助你管理任务、培养新习惯并优化时间 | A comprehensive productivity app designed to help you manage tasks, develop new habits, and optimize your time",
     "homepage": "https://whph.ahmetcetinkaya.me",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ahmet-cetinkaya/whph/releases/download/v0.24.4/whph-v0.24.4-windows-setup.exe",
-            "hash": "de20ed0868c695450ab56da7f14a1f50390939f4f79fee292d085698fc50f4c0"
+            "url": "https://github.com/ahmet-cetinkaya/whph/releases/download/v0.24.5/whph-v0.24.5-windows-setup.exe",
+            "hash": "dbead65b105f9b159c4a85f4997c46338f14262616453308bdf3705ab4320742"
         }
     },
     "shortcuts": [
